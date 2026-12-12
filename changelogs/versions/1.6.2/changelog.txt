@@ -1,0 +1,33 @@
+A patch with a few new helpers, a fresh Starcatcher and a bundle of mod updates.
+
+NEW ARRIVALS
+
+- libtooltips 3.0: a library mod that other mods use for tooltips.
+- Selling Bin 1.6: a new mod for selling items.
+- SSRD 1.8.8: an add-on for Distant Horizons that handles physics contraptions.
+- Fancy Tab Sections 6.2.1: a dependency of Starcatcher.
+
+UNDER THE HOOD
+
+- Complementary Reimagined and Complementary Unbound r5.10 are back as downloads, so the Farbound shader presets work again.
+- The resource packs Fresh Animations and its extensions, FreshCompats, and the packs by Drodi and Bray now ship inside the pack files instead of as downloads.
+
+CONFIG CHANGES
+
+New configs
+- Distant Horizons: now a default config of the pack, with logging turned off.
+
+MOD SHELF
+
+10 mods were updated.
+
+- Amendments: 2.3.2 → 2.3.4
+- Copper Overthrow: 1.1.0 → 1.1.1
+- Create Lazy Tick: 2.7.34 → 2.7.35
+- Create Propulsion: 2.0 → 2.1
+- CreativeCore: 2.13.56 → 2.13.57
+- Diegesis: 1.0.0-beta.19.4 → 1.0.0-beta.21
+- Epic Structures Villages: 2.0.0 → 2.0.1
+- Hybrid Aquatic Starcatcher Compat: 0.6.3 → 0.6.5
+- Moonlight: 3.9.0 → 3.9.2
+- Starcatcher: 3.3.10 → 4.4

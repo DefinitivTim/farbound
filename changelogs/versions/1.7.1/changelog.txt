@@ -1,0 +1,13 @@
+A small patch that makes sure Vista's video tools really arrive with the pack.
+
+FIXED
+
+- The ffmpeg tools of Vista that 1.7.0 listed as shipped were missing from the pack files. They are included now, so the Wave Gate has what it needs to work out of the box.
+
+CONFIG CHANGES
+
+- No config changes in this version.
+
+MOD SHELF
+
+No mods were updated.

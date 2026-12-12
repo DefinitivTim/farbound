@@ -1,0 +1,10 @@
+A small patch that brings the shader defaults back and tunes a few quest rewards.
+
+UNDER THE HOOD
+
+- Several quest reward tables were adjusted.
+
+CONFIG CHANGES
+
+Client defaults
+- Iris: new default config, shaders are on with Complementary Reimagined + Euphoria Patches and the shadow distance is 32.

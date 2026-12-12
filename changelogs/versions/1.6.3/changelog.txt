@@ -1,0 +1,16 @@
+A tidy-up patch that clears out leftovers and puts the resource pack order straight.
+
+UNDER THE HOOD
+
+- The extra folder of default settings (default options, server list, Distant Horizons and Iris defaults and a second copy of the shader presets) is no longer shipped.
+- Leftover config backup files (.bak) are no longer shipped.
+- The small placeholder text files of the shader presets are removed.
+
+CONFIG CHANGES
+
+Changed configs
+- Paxi: the resource pack load order now lists the Fresh Animations packs (including the extensions and FreshCompats) and the Drodi and Bray packs, and Refined Buckets points to 3.0.
+
+MOD SHELF
+
+No mods were updated.

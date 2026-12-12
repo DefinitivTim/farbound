@@ -2,6 +2,574 @@
 
 Alle wichtigen Änderungen an Farbound, neueste Version zuerst. Diese deutsche Fassung beginnt bei 1.1.1. Ältere Versionen findest du im englischen [CHANGELOG](CHANGELOG.md). Sichere vor jedem Update deine Welten.
 
+## 1.7.2 (2026-12-12)
+
+*Ein Patch, der die Ragdolls nach Hause schickt, etwas Render-Arbeit spart und einen Stapel Mods auf den neuesten Stand bringt.*
+
+### Behoben
+- Der Update-Check meldete in Version 1.7.1 die Version 1.7.0. Er zeigt wieder die richtige Version an.
+
+### Unter der Haube
+- Greased Gears 0.9.2 überspringt unnötige Buffer-Flushes nach den Render-Durchgängen von Create: Overpressure, Create: Simulated Coasters und SeeU, wenn in dem Frame nichts gezeichnet wurde.
+- Starcatcher 5.0 und libtooltips 4.0 sind große Versionssprünge.
+
+### Abschied
+- Sable Player Ragdoll
+- Ragdoll Reactions
+
+### Config-Änderungen
+**Neue Optionen aus aktualisierten Mods**
+- Greased Gears: Die Flush-Schutzfunktionen für Overpressure, Coasters und SeeU sind an, ein Debug-Log dafür ist aus.
+- Starcatcher: neue Client-Optionen für das Hit-Timing, die Einheiten von Fischgröße und -gewicht, die Reihenfolge des Guides sowie Position und Skalierung des Minispiels und seiner Einblendungen.
+- libtooltips: Ein Hinweis zum Gedrückthalten von Shift ist an, und die Standardfarbe wird jetzt als Hex-Text geschrieben.
+- Moonlight: Der Config-Bildschirm zeigt eine Kachel für jede installierte Mod mit Config-Bildschirm (an).
+- Starter Kit: Eine Option für FTB Team Bases (aus) ersetzt die für FTB Team Islands.
+
+### Mod-Regal
+24 Mods wurden aktualisiert.
+
+- **BCLib:** `21.0.32` → `21.0.33`
+- **Better End:** `21.0.42` → `21.0.43`
+- **Better Nether:** `21.0.33` → `21.0.34`
+- **Collective:** `8.92` → `8.95`
+- **CreativeCore:** `2.13.57` → `2.13.58`
+- **DH Turbo:** `1.6.4` → `1.6.5`
+- **Diegesis:** `1.0.0-beta.24` → `1.0.0-beta.25`
+- **Drippy Loading Screen:** `3.2.0` → `3.2.1`
+- **Fast IP Ping:** `1.0.12` → `1.0.13`
+- **FWA:** `1.3.10` → `1.3.10-patch.1`
+- **Greased Gears:** `0.9.0` → `0.9.2`
+- **Hands-On Delight:** `1.9.1` → `1.10.0`
+- **Hands-On Let's Do:** `1.3.3` → `1.3.4`
+- **libtooltips:** `3.0` → `4.0`
+- **Moonlight:** `3.9.4` → `3.9.5`
+- **Optimized Block Entities:** `1.2.16` → `1.2.16-patch.1`
+- **Reflex:** `1.1.6` → `1.2.0`
+- **REMI:** `4.9.2` → `4.9.3`
+- **Sophisticated Backpacks:** `3.26.26.2281` → `3.26.27.2292`
+- **Sophisticated Storage:** `1.6.27.2261` → `1.6.28.2278`
+- **Starcatcher:** `4.4` → `5.0`
+- **Starter Kit:** `9.0` → `9.1`
+- **WorldWeaver:** `21.0.35` → `21.0.36`
+- **WunderLib:** `21.0.11` → `21.0.12`
+
+## 1.7.1 (2026-12-11)
+
+*Ein kleiner Patch, der dafür sorgt, dass die Video-Werkzeuge von Vista wirklich im Pack ankommen.*
+
+### Behoben
+- Die ffmpeg-Werkzeuge von Vista, die 1.7.0 als mitgeliefert aufgeführt hat, fehlten in den Pack-Dateien. Sie sind jetzt dabei, sodass das Wave Gate direkt funktioniert.
+
+### Config-Änderungen
+- Keine Config-Änderungen in dieser Version.
+
+### Mod-Regal
+Es wurden keine Mods aktualisiert.
+
+## 1.7.0: Fresh Cargo (2026-12-11)
+
+*Hallo, Farbounder! Frische Fracht ist da: Das Pack sieht dank Distant Horizons 3.4.1 und DH Turbo viel weiter, eine Kiste neuer Mods landet am Dock und zehn neue Quests warten im Questbuch. Obendrein haben 71 Mods ein Update bekommen.*
+
+### Segel setzen
+- **Distant Horizons 3.4.1 und DH Turbo.** Der Horizont wurde aktualisiert, und DH Turbo erzeugt ferne Landschaft direkt aus dem Weltrauschen.
+- **Neue Mods.** Create Avionics, Vista, Create: Overpressure, Woodworks, Sable Player Ragdoll, Ragdoll Reactions und Create Diagram kommen ins Pack.
+- **10 neue Quests.** Darunter Air Mail, Prime Time, Drive-In und Slide Show, in Supply Chain, Off Duty und Clockwork.
+
+### Neu an Bord
+- DH Turbo 1.6.4: erzeugt ferne Landschaft für Distant Horizons aus dem Weltrauschen
+- Create Avionics 0.7.0: ComputerCraft-Peripheriegeräte für Create: Simulated und Create: Aeronautics
+- Vista 6.0.4: Fernseher und Kameras, um einen anderen Ort aus der Ferne zu beobachten
+- Create: Overpressure 0.1.7.4: Rohrpost für Items und Gleitschienen
+- Sable Player Ragdoll 0.8.1: physikgesteuerte Ragdolls für Spieler
+- Ragdoll Reactions 0.8.0: lässt dich zur Ragdoll werden, wenn du abstürzt, hart bremst oder bei hohem Tempo scharf abbiegst
+- Create Diagram 0.2.1: ein Flussdiagramm-Editor im Spiel, mit dem du deine Fabriken planst
+- Woodworks 4.0.2: ein Sägewerk und mehr Holzvarianten
+- Blueprint 8.2.2 und Asphodel API 1.4.3: Bibliotheken für andere Mods
+- Iris Bonk 0.1.5, Veil Bonk 0.3.2, Iris Shader Folder 1.4.5, Sable Fix Mod 1.1.0, Let It Walk Propulsion Fix 0.1.1 und DnD Aero Compat 1.0.0
+
+### Unter der Haube
+- Complementary Reimagined und Complementary Unbound sind auf r5.10.1 mit Euphoria Patcher 1.11.6 umgezogen. Die Farbound-Shader-Presets wurden darauf neu gebaut.
+- Selling Bin 2.0, SSRD 2.1.1 Beta, Redirected 2.0 und Player Animation Lib 2.0 sind große Versionssprünge.
+- Die REMI-Stack-Groups wurden überarbeitet: Es gibt neue gemeinsame Gruppen, und Woodworks und einige andere Mods haben eigene bekommen.
+- Eisendraht wird jetzt direkt aus einem Eisenbarren gesägt. Vorher konnte das Sägen eines Eisenblechs stattdessen eine Create-Motorbaugruppe starten, statt Draht zu liefern.
+- Rezepte mit Kabeljau, Lachs oder Tropenfisch akzeptieren auch die passenden Starcatcher-Fische.
+- Doppelte Flüssigkeiten sind im Rezeptbrowser ausgeblendet. Es ändert sich nur die Anzeige.
+- Die Beitrittshinweise von Overpressure und Veinminer sind abgeschaltet.
+- Refined Torches ist auf 2.2.1 und die Fresh-Animations-Erweiterungen sind auf 1.10.2 gewechselt.
+- Die ffmpeg-Werkzeuge von Vista werden mit dem Pack geliefert.
+
+### Abschied
+- Create Dynamic Light
+- Distant Horizons SeedGen wird weiter mitgeliefert, ist aber deaktiviert
+
+### Config-Änderungen
+**Server**
+- Create Propulsion: Lava als Triebwerks-Treibstoff hat jetzt einen eigenen Eintrag.
+- Loconautics: neue Grenzen dafür, wie viel Auftrieb einen Waggon von der Schiene hebt, und für Schienenenden.
+- Cosmonautics: Der Magnetic Stabilizer ist jetzt der Gyrodyne (Stärke 100), und das Jetpack beschleunigt sanfter.
+- Starcatcher: Die Obergrenze der Fangwert-Optionen ist jetzt 10.
+
+**Client-Standards**
+- Distant Horizons: Der oberste Block ferner Klippen zeigt die Grastextur, und Bambus ist nicht mehr von den Texturen ausgenommen.
+
+**Neue Optionen aus aktualisierten Mods**
+- Selling Bin: Mülleimer können einmal am Tag alle Items verkaufen (aus), und die Lagergröße ist auf 1728 Items gesetzt. Die Preisanzeige im Client hat neue Optionen.
+- Starcatcher: eine Einblendung der gefangenen Fische über der Hotbar (an).
+- Fetzi's Displays: eine maximale Item-Skalierung von 500.
+
+**Neue Configs**
+- Blueprint, Create Avionics, DH Turbo, DnD Aero Compat, Iris Bonk, Iris Shader Folder, Let It Walk Propulsion Fix, Overpressure, Ragdoll Reactions, Sable Fix Mod, Sable Player Ragdoll, SSRD, Vista und Woodworks.
+- Epic Structures Villages: Platzierungs- und Schalteroptionen für die Strukturen.
+
+### Mod-Regal
+71 Mods wurden aktualisiert.
+
+- **Ambient Sounds:** `6.3.11` → `6.3.12`
+- **Amendments:** `2.3.4` → `2.3.6`
+- **Balm:** `21.0.67` → `21.0.68`
+- **Bandwidth Optimizer:** `5.10.33.161` → `5.10.35.170`
+- **BCLib:** `21.0.31` → `21.0.32`
+- **Better End:** `21.0.40` → `21.0.42`
+- **Better Nether:** `21.0.31` → `21.0.33`
+- **Client Tweaks:** `21.1.15` → `21.1.16`
+- **Collective:** `8.88` → `8.92`
+- **Colorwheel:** `1.3.2` → `1.3.3`
+- **Continuity:** `3.0.12` → `3.0.13`
+- **Cosmonautics:** `26.08.307` → `26.12.310`
+- **Create Advanced Optimization:** `1.6` → `1.7`
+- **Create Lazy Tick:** `2.7.35` → `2.7.36`
+- **Critters and Companions:** `2.7.0` → `2.7.1`
+- **Curios:** `9.5.1` → `9.6.1`
+- **Diegesis:** `1.0.0-beta.21` → `1.0.0-beta.24`
+- **Distant Horizons:** `3.3.3` → `3.4.1`
+- **Drippy Loading Screen:** `3.1.5` → `3.2.0`
+- **Entity Culling:** `1.12.2` → `1.12.3`
+- **Entity Model Features:** `3.3.15` → `3.3.16`
+- **Entity Texture Features:** `7.2.8` → `7.2.9`
+- **Epic Structures Dungeons:** `1.2.5` → `1.2.9`
+- **Euphoria Patcher:** `1.11.2` → `1.11.6`
+- **Extreme Sound Muffler:** `3.57` → `4.07`
+- **FancyMenu:** `3.11.0` → `3.11.2`
+- **Fetzi's Displays:** `1.1.1` → `1.2.0`
+- **Flerovium:** `1.2.0` → `1.1.2`
+- **Flowery Mooblooms:** `3.0.3` → `3.0.4`
+- **Friends & Foes:** `5.0.6` → `5.0.7`
+- **Fusion:** `1.3.16` → `1.3.17`
+- **Greased Gears:** `0.8.1` → `0.9.0`
+- **Hands-On Delight:** `1.8.0` → `1.9.1`
+- **Hands-On Let's Do:** `1.3.2` → `1.3.3`
+- **HAPI:** `1.2.0` → `1.2.1`
+- **Hybrid Aquatic:** `1.7.4` → `1.7.5`
+- **Hybrid Aquatic Starcatcher Compat:** `0.6.5` → `0.6.6`
+- **Immersive Melodies:** `0.8.5` → `0.8.6`
+- **Immersive Overlays:** `1.8.7` → `1.8.9`
+- **Iris Search:** `1.8.4` → `1.9.0`
+- **Ixeris:** `4.6.11` → `4.7.0`
+- **JEI Optimizer:** `1.2.2` → `1.2.3`
+- **LDLib2:** `2.2.48` → `2.2.49`
+- **Let's Do Blooming Nature:** `1.1.13` → `1.1.15`
+- **Let's Do Brewery:** `2.1.14` → `2.1.15`
+- **Let's Do Candlelight:** `2.1.16` → `2.1.17`
+- **Let's Do Farm & Charm:** `1.1.30` → `1.1.31`
+- **Lightspeed:** `2.0.14` → `2.0.16`
+- **Loconautics:** `0.1.3BETA` → `0.1.4BETA`
+- **Mezz Config:** `0.7.1` → `0.7.3`
+- **Modonomicon:** `1.123.2` → `1.123.3`
+- **Moonlight:** `3.9.2` → `3.9.4`
+- **NERB:** `0.6.2` → `0.6.2.1`
+- **Player Animation Lib:** `1.1.6` → `2.0.4`
+- **Punchy:** `3.2b` → `3.2c`
+- **Punchy Moves:** `1.0.9b` → `1.1`
+- **Redirected:** `1.0.0` → `2.0.0`
+- **REMI:** `4.9.0` → `4.9.2`
+- **Selling Bin:** `1.6` → `2.0`
+- **Skin Layers 3D:** `1.11.4` → `1.12.0`
+- **Sophisticated Backpacks:** `3.26.23.2263` → `3.26.26.2281`
+- **Sophisticated Core:** `1.5.44.2506` → `1.5.49.2524`
+- **Sophisticated Inventory Interactions:** `0.1.16.239` → `0.1.17.241`
+- **Sophisticated Storage:** `1.6.24.2256` → `1.6.27.2261`
+- **Sophisticated Storage In Motion:** `0.10.39.401` → `0.10.40.413`
+- **Sound Physics Remastered:** `1.5.2` → `1.5.5`
+- **SSRD:** `1.8.8` → `2.1.1-beta`
+- **Starcatcher Delight:** `3.2` → `4.0`
+- **SuperMartijn642's Core Lib:** `1.1.26b` → `1.1.27`
+- **Supplementaries:** `4.1.4` → `4.1.6`
+- **WorldWeaver:** `21.0.34` → `21.0.35`
+
+*Frische Fracht, weite Horizonte. Wir sehen uns da draußen!*
+*Tim*
+
+## 1.6.4 (2026-12-03)
+
+*Ein schneller Patch, der die Standardeinstellungen wieder dorthin legt, wo sie hingehören.*
+
+### Behoben
+- Der Ordner mit den Standardeinstellungen, der in 1.6.3 entfernt wurde, war aus Versehen weg. Er ist zurück: Standard-Optionen, Serverliste, Distant-Horizons- und Iris-Standards und die Kopien der Shader-Presets.
+
+### Config-Änderungen
+- Keine Config-Änderungen in dieser Version.
+
+### Mod-Regal
+Es wurden keine Mods aktualisiert.
+
+## 1.6.3 (2026-12-03)
+
+*Ein Aufräum-Patch, der Altlasten entfernt und die Reihenfolge der Ressourcenpakete geraderückt.*
+
+### Unter der Haube
+- Der zusätzliche Ordner mit Standardeinstellungen (Standard-Optionen, Serverliste, Distant-Horizons- und Iris-Standards und eine zweite Kopie der Shader-Presets) wird nicht mehr mitgeliefert.
+- Übrig gebliebene Config-Sicherungsdateien (.bak) werden nicht mehr mitgeliefert.
+- Die kleinen Platzhalter-Textdateien der Shader-Presets sind entfernt.
+
+### Config-Änderungen
+**Geänderte Configs**
+- Paxi: Die Ladereihenfolge der Ressourcenpakete führt jetzt die Fresh-Animations-Pakete (samt Erweiterungen und FreshCompats) sowie die Pakete von Drodi und Bray auf, und Refined Buckets zeigt auf 3.0.
+
+### Mod-Regal
+Es wurden keine Mods aktualisiert.
+
+## 1.6.2 (2026-12-03)
+
+*Ein Patch mit ein paar neuen Helfern, einem frischen Starcatcher und einem Bündel an Mod-Updates.*
+
+### Neu an Bord
+- libtooltips 3.0: eine Bibliothek, die andere Mods für Tooltips nutzen.
+- Selling Bin 1.6: eine neue Mod zum Verkaufen von Items.
+- SSRD 1.8.8: eine Erweiterung für Distant Horizons, die Physik-Konstruktionen behandelt.
+- Fancy Tab Sections 6.2.1: eine Abhängigkeit von Starcatcher.
+
+### Unter der Haube
+- Complementary Reimagined und Complementary Unbound r5.10 gibt es wieder als Downloads, sodass die Farbound-Shader-Presets wieder funktionieren.
+- Die Ressourcenpakete Fresh Animations samt Erweiterungen, FreshCompats und die Pakete von Drodi und Bray sind jetzt in den Pack-Dateien statt als Downloads.
+
+### Config-Änderungen
+**Neue Configs**
+- Distant Horizons: ist jetzt eine Standard-Config des Packs, mit ausgeschaltetem Logging.
+
+### Mod-Regal
+10 Mods wurden aktualisiert.
+
+- **Amendments:** `2.3.2` → `2.3.4`
+- **Copper Overthrow:** `1.1.0` → `1.1.1`
+- **Create Lazy Tick:** `2.7.34` → `2.7.35`
+- **Create Propulsion:** `2.0` → `2.1`
+- **CreativeCore:** `2.13.56` → `2.13.57`
+- **Diegesis:** `1.0.0-beta.19.4` → `1.0.0-beta.21`
+- **Epic Structures Villages:** `2.0.0` → `2.0.1`
+- **Hybrid Aquatic Starcatcher Compat:** `0.6.3` → `0.6.5`
+- **Moonlight:** `3.9.0` → `3.9.2`
+- **Starcatcher:** `3.3.10` → `4.4`
+
+## 1.6.1 (2026-12-01)
+
+*Ein kleiner Patch, der den Blick zum Horizont öffnet und ein paar Pakete und Tabs aufräumt.*
+
+### Neu an Bord
+- Distant Horizons 3.3.3: zeichnet ferne Landschaft in reduziertem Detail, sodass du weit über die normale Sichtweite hinaus siehst.
+- Distant Horizons SeedGen 0.9.1: eine Erweiterung für Distant Horizons, die mit dem Weltseed arbeitet.
+- EMI Recipe Sharing 1.0.4: eine EMI-Erweiterung, mit der du Rezepte im Chat teilst.
+
+### Unter der Haube
+- Complementary Reimagined und Complementary Unbound r5.10 werden nicht mehr als eigene Downloads geliefert.
+- Die Stack-Groups von REMI wurden überarbeitet.
+- Die Kupferlaternen von Copper Overthrow sind entfernt, weil sie vorhandene doppelt haben.
+- Tab Tailor hat Tabs für Trade Works und Fetzi's Displays bekommen.
+- Die Standard-Config von Iris wird nicht mehr mitgeliefert.
+
+### Config-Änderungen
+**Neue Optionen aus aktualisierten Mods**
+- Punchy Moves: neue Gesichtsoptionen.
+- Fetzi's Displays: neue Option für eine Chatnachricht.
+
+**Neue Configs**
+- Distant Horizons: ein Renderradius von 256 Chunks, mittlere Qualität und standardmäßig ausgeschaltetes Rendering.
+
+### Mod-Regal
+3 Mods wurden aktualisiert.
+
+- **Bandwidth Optimizer:** `5.10.33.160` → `5.10.33.161`
+- **GeckoLib:** `4.9.5` → `4.9.6`
+- **Moonlight:** `3.8.5` → `3.9.0`
+
+## 1.6.0: Thrust & Throttle (2026-11-30)
+
+> [!IMPORTANT]
+> Die Blitzableiter von Friends & Foes sind in diesem Update entfernt, weil Vanilla Backport schon eigene mitbringt. Sie verschwinden aus bestehenden Welten und Inventaren. Bitte sichere vor dem Update deine Welten.
+
+*Ahoi, Farbounder! Wirf die Triebwerke an, such dir den Shader, der zu deinem Rechner passt, und lies die Welt von einem Display ab. Das Questbuch ist wieder gewachsen, und das Pack läuft jetzt auf NeoForge 21.1.268.*
+
+### Segel setzen
+- **Create Propulsion 2.0.** Die Triebwerke wurden gründlich überarbeitet: Die Abgasfahne lässt sich als Partikel, mit einem Shader oder als blockige Voxel-Fahne zeichnen, der Schub wurde neu abgestimmt, und die neuen Tablet-Apps können Kamerabilder zeigen.
+- **Farbound-Shader-Presets.** Drei fertige Looks, Low, Medium und High, gebaut auf Complementary Reimagined und Euphoria Patches. Medium ist der neue Standard.
+- **Neue Mods.** Fetzi's Displays, Trade Works, Better Beacons, Hands-On Let's Do und Bandwidth Optimizer kommen ins Pack.
+- **15 neue Quests.** Darunter Bogie Nights, Let There Be Light, Laser Focus und Power Up, verteilt auf mehrere Kapitel. Grand Designs, Overland, Skyward, Supply Chain, Through the Flames und Where It Begins wurden überarbeitet.
+
+### Neu an Bord
+- Farbound-Shader-Presets: Low, Medium und High
+- Fetzi's Displays 1.1.1
+- Trade Works 1.0.8
+- Better Beacons 2.1.1
+- Hands-On Let's Do 1.3.2
+- Bandwidth Optimizer 5.10.33.160
+- Cerbon's API 1.3.0: eine Bibliothek für andere Mods
+- Friends & Foes 5.0.6 bringt den Barnacle
+
+### Unter der Haube
+- Das Pack braucht jetzt NeoForge 21.1.268 (vorher 21.1.266).
+- Die Säge von Create funktioniert nicht mehr als Steinsäge.
+- Die Mehl-, Zwiebel- und Tomatensäcke von Farm & Charm brauchen jetzt Faden.
+- Mehrere Gussform-Rezepte von Create Big Cannons und dem Autocannon-Addon wurden überarbeitet.
+- Rezeptanpassungen für Möbel, Wege und ein paar andere Mods.
+- Greased Gears 0.8.1: Die Chunk-Builder-Threads von Sodium nutzen den Index für dynamisches Licht ebenfalls, sodass das Neuaufbauen von Chunks mit bewegten Lichtern schneller geht.
+- Übrig gebliebene Caches und erzeugte Daten werden nicht mehr im Pack mitgeliefert.
+
+### Abschied
+- Wither Spawn Animation
+- Die Blitzableiter von Friends & Foes, Vanilla Backport behält seine eigenen
+
+### Config-Änderungen
+**Server**
+- Create: Die Säge funktioniert nicht als Steinsäge (aus).
+- Friends & Foes: Die Oxidation der Blitzableiter ist aus, der Barnacle spawnt mit Gewicht 4.
+- Create Propulsion: Triebwerks- und Treibstoffwerte für Version 2.0 neu abgestimmt.
+
+**Client-Standards**
+- Iris: Der Standard-Shader ist das Farbound Medium Preset.
+- Create Propulsion: Triebwerksfahnen werden standardmäßig als Partikel gezeichnet.
+- REMI: Kategorisierte Tag-Seiten sind aus.
+- Copper Overthrow: Die Brillen-Einblendung ist an.
+- Greased Gears: Der Chunk Builder nutzt den Index für dynamisches Licht (an).
+
+**Neue Optionen aus aktualisierten Mods**
+- Create Railways Navigator: Option, die Zwischenablage des Computers zu nutzen (aus), und eine experimentelle Korrektur der Wegkosten (aus).
+- Amendments: neue Optionen für das Drehen der Schallplatte und die Auswahlanimation.
+
+**Neue Configs**
+- Bandwidth Optimizer, Better Beacons, Fetzi's Displays und Hands-On Let's Do.
+
+### Mod-Regal
+36 Mods wurden aktualisiert.
+
+- **Amendments:** `2.3.0` → `2.3.2`
+- **BadOptimizations:** `2.4.1` → `3.0.1`
+- **BCLib:** `21.0.30` → `21.0.31`
+- **Controlling:** `19.0.5` → `19.0.7`
+- **Copper Overthrow:** `1.0.2` → `1.1.0`
+- **Create Connected:** `1.3.3` → `1.3.4`
+- **Create Lazy Tick:** `2.7.33` → `2.7.34`
+- **Create Propulsion:** `1.1.5` → `2.0`
+- **Create Railways Navigator:** `0.10.0` → `0.10.1`
+- **Create Ratatouille:** `1.4.0` → `1.4.1`
+- **Entity Model Features:** `3.3.12` → `3.3.15`
+- **Entity Texture Features:** `7.2.7` → `7.2.8`
+- **Fancy Toasts:** `1.5.1` → `1.6.0`
+- **Friends & Foes:** `5.0.5` → `5.0.6`
+- **GeckoLib:** `4.9.4` → `4.9.5`
+- **Greased Gears:** `0.8.0` → `0.8.1`
+- **Hands-On Delight:** `1.7.2` → `1.8.0`
+- **Immersive Melodies:** `0.8.4` → `0.8.5`
+- **Just Enough Items:** `19.76.1.481` → `19.76.1.484`
+- **LDLib2:** `2.2.47` → `2.2.48`
+- **Lightspeed:** `2.0.7hotfix3` → `2.0.14`
+- **ModernFix:** `5.27.27` → `5.28.0`
+- **Modonomicon:** `1.123.1` → `1.123.2`
+- **Oh The Biomes We've Gone:** `2.6.3` → `2.6.4`
+- **Optimized Block Entities:** `1.2.15` → `1.2.16`
+- **Petrol's Parts:** `1.3.7` → `1.3.8`
+- **Petrolpark:** `1.5.12` → `1.5.14`
+- **Random Optimization:** `1.7.7` → `1.8.0`
+- **Smart Bounds:** `1.0.0` → `1.1.0`
+- **Sophisticated Core:** `1.5.43.2504` → `1.5.44.2506`
+- **Sophisticated Storage:** `1.6.22.2244` → `1.6.24.2256`
+- **Sophisticated Storage Create Integration:** `0.1.24.252` → `0.1.25.260`
+- **Sophisticated Storage In Motion:** `0.10.38.395` → `0.10.39.401`
+- **Take a Seat:** `1.0.4` → `1.0.5`
+- **VB Compat:** `2.3` → `2.4`
+- **WorldWeaver:** `21.0.32` → `21.0.34`
+
+*Guten Wind und sanfte Landungen. Wir sehen uns am Himmel!*
+*Tim*
+
+## 1.5.4 (2026-11-26)
+
+*Ein kleiner Patch für ein verregnetes Fenster und eine Versionsnummer, die endlich die Wahrheit sagt.*
+
+### Behoben
+- Der Update-Check meldete in allen Versionen von 1.5.1 bis 1.5.3 die Version 1.5.0. Er zeigt wieder die richtige Version an.
+
+### Neu an Bord
+- Weather Glass 0.6.2: Regen läuft an deinen Fenstern herunter, bei Kälte setzen sich Frost und Schneeflocken auf dem Glas ab, und in trockenen Biomen sammelt sich nach Staubstürmen Sand.
+
+### Unter der Haube
+- Greased Gears 0.8.0 beschleunigt dynamisches Licht: Sodium Dynamic Lights sortiert Lichtquellen nach Chunk-Abschnitt und merkt sich das Licht einer Blockposition für den Rest des Frames, sodass eine Abfrage nur nahe Quellen prüft.
+- Greased Gears sorgt außerdem dafür, dass Sophisticated Backpacks die Renderdaten eines Rucksacks einmal pro Änderung statt zweimal pro Frame liest.
+- Weather Glass wird in den Pack-Dateien statt als Download geliefert.
+
+### Config-Änderungen
+**Neue Optionen aus aktualisierten Mods**
+- Greased Gears: Räumlicher Index und Frame-Cache für dynamisches Licht sowie der Render-Cache für Rucksäcke sind an, der Prüfmodus für dynamisches Licht ist aus.
+
+**Neue Configs**
+- Weather Glass: Atem beschlägt kaltes Glas, Staubstürme sind auf mittlerer Stufe, und das Glas anderer Mods wird automatisch gefunden.
+
+### Mod-Regal
+4 Mods wurden aktualisiert.
+
+- **Diegesis:** `1.0.0-beta.19.3` → `1.0.0-beta.19.4`
+- **Greased Gears:** `0.7.0` → `0.8.0`
+- **Hexalia:** `1.3.8.2` → `1.3.8.3`
+- **Lightspeed:** `2.0.7hotfix` → `2.0.7hotfix3`
+
+## 1.5.3 (2026-11-25)
+
+*Ein winziger Patch, der einen Export-Ausrutscher aufräumt und zwei Info-Mods auf den neuesten Stand bringt.*
+
+### Behoben
+- Extra Quests hatte sich in 1.5.2 aus Versehen eingeschlichen. Es ist wieder entfernt.
+
+### Config-Änderungen
+- Keine Config-Änderungen in dieser Version.
+
+### Mod-Regal
+2 Mods wurden aktualisiert.
+
+- **Advanced Core Info:** `1.5.0` → `1.6.0`
+- **Advanced Loot Info:** `2.5.0` → `2.6.0`
+
+## 1.5.2 (2026-11-25)
+
+*Ein kleiner Patch für geschmeidigere Standardwerte im Client.*
+
+### Config-Änderungen
+**Client-Standards**
+- SeeU: maximale Renderdistanz 2033 Blöcke (vorher 4272) und Animationsdistanz 651 (vorher 2032).
+- Sodium: Chunk-Aufbau wird immer verzögert (vorher null Frames).
+- Gnetum: Die Config wird mitgeliefert, die Verteilung der HUD-Updates bleibt an.
+
+## 1.5.1 (2026-11-25)
+
+*Ein kleiner Patch, der die Shader-Standards zurückbringt und ein paar Quest-Belohnungen abstimmt.*
+
+### Unter der Haube
+- Mehrere Belohnungstabellen der Quests wurden angepasst.
+
+### Config-Änderungen
+**Client-Standards**
+- Iris: neue Standard-Config, Shader sind an mit Complementary Reimagined + Euphoria Patches, die Schattenweite beträgt 32.
+
+## 1.5.0: Tow & Tether (2026-11-25)
+
+> [!IMPORTANT]
+> Create Food ist in diesem Update entfernt. Die übrigen Lebensmittel, Zutaten und Blöcke verschwinden aus bestehenden Welten und Inventaren. Bitte sichere vor dem Update deine Welten.
+
+*Ahoi, Farbounder! Spann an, bind fest und nimm die ganze Herde mit. Züge haben echtes Gewicht, Erzadern fallen mit einem Schlag, und die Welt ist ein Stück leichter zu überblicken.*
+
+### Segel setzen
+- **Create: Towed.** Binde Tiere und Mobs mit Physik-Seilen an deine Fahrzeuge und nimm sie mit auf die Fahrt. Standardmäßig zwei Seile pro Lebewesen.
+- **Loconautics.** Züge mit echtem Gewicht. Sie fahren als physikalische Fahrzeuge auf den Schienen, angetrieben von einer Bearing Axle, die aus deinem Stressnetz zieht, und Stationen setzen auch normale Create-Züge zusammen. Noch in der Beta, rechne also mit rauen Kanten.
+- **Biome Blends und Terralith Biome Saplings.** Mehr Leben an den Rändern der Welt. Biome Blends ist eine frühe Beta, ein Backup vor dem Update ist also doppelt klug.
+- **Veinminer.** Schleich und baue eine ganze Ader mit einem Schlag ab, standardmäßig bis zu 64 Blöcke. Enchanted Veinminer bringt es als Verzauberung.
+- **Leichteres Gepäck.** Create Food, Tree Physics und Particle Rain verlassen das Pack. Lies vor dem Update den Hinweis oben.
+
+### Neu an Bord
+- Create: Towed 1.3.0
+- Loconautics 0.1.3 BETA
+- Biome Blends und Terralith Biome Saplings
+- Biome Spy: viel schnellere /locate- und Nature-Compass-Suchen
+- Veinminer und Enchanted Veinminer
+- Let's Do Foundation: die gemeinsame Bibliothek der Let's-Do-Mods
+
+### Unter der Haube
+- Ein neues Questkapitel, Hall of Fame, dazu Anpassungen in den meisten anderen Kapiteln.
+- Lebensmittelrezepte wurden angepasst, damit alles auch ohne Create Food herstellbar bleibt: Rezepte von Farm & Charm, Cutting Board und Weizenteig, dazu ein Skript, das gemeinsame Zutaten vereinheitlicht.
+- Fässer, Kisten und Tabletts von Deco Storage lassen sich mit Kupfernuggets füllen und wieder leeren.
+- Die Rezepte für den Small Airplane Engine und den Radar Warning Receiver wurden angepasst.
+- Mehrere Belohnungstabellen der Quests wurden überarbeitet.
+- Du kannst diesen Changelog jetzt auch im Spiel lesen.
+
+### Abschied
+- Create Food
+- Tree Physics
+- Particle Rain
+- Das Ressourcenpaket Fresh Compats
+- Die Shader-Erweiterung Supplemental Patches
+
+### Config-Änderungen
+**Server**
+- Create: Towed: neue Config, ein Lebewesen kann bis zu 2 Seile tragen.
+- Loconautics: Stationen setzen sowohl Physik-Züge als auch normale Create-Züge zusammen (beides an).
+
+**Client-Standards**
+- REMI: Die Position des Kreativ-Tabs wird gespeichert.
+- Punchy: Die Boombox des Music Disc Maker ist ausgenommen.
+- Foundation: Kurze Schritt-für-Schritt-Tipps erscheinen oben am Bildschirm, jeder nur einmal.
+- TRMT: Die Mipmap-Korrektur ist aus.
+
+**Neue Optionen aus aktualisierten Mods**
+- TRMT: neue Optionen für Schnee, freies Umherlaufen und einen Wege-Tempobonus (an).
+
+**Neue Configs**
+- Veinminer: höchstens 64 Blöcke pro Ader, Schleichen erforderlich.
+- Create: Towed, Loconautics und Biome Blends.
+
+### Mod-Regal
+51 Mods wurden aktualisiert.
+
+- **Amendments:** `2.2.7` → `2.3.0`
+- **BCLib:** `21.0.29` → `21.0.30`
+- **Better End:** `21.0.39` → `21.0.40`
+- **Better Nether:** `21.0.30` → `21.0.31`
+- **Climbable Ropes:** `2.2.2` → `2.2.3`
+- **Collective:** `8.87` → `8.88`
+- **Corn Expansion:** `1.3.0` → `1.3.1`
+- **Create Aeronautics: Throwable Rope Connector:** `0.5.0` → `0.5.1`
+- **Create Diesel Generators:** `1.3.15` → `1.3.16`
+- **Create Nuclear:** `2.0.1` → `2.0.2`
+- **Create Radar:** `5.1.1` → `5.1.3`
+- **CreativeCore:** `2.13.54` → `2.13.56`
+- **Diegesis:** `1.0.0-beta.14` → `1.0.0-beta.19.3`
+- **Entity Culling:** `1.12.1` → `1.12.2`
+- **Fancy World Animations:** `1.3.7-patch.2` → `1.3.10`
+- **FancyMenu:** `3.10.0` → `3.11.0`
+- **Fruits Delight:** `1.2.14` → `1.2.14+2`
+- **GeckoLib:** `4.9.3` → `4.9.4`
+- **Hands-On Delight:** `1.6.1` → `1.7.2`
+- **HAPI:** `1.1.3` → `1.2.0`
+- **Hybrid Birds:** `1.3.3` → `1.3.4`
+- **Just Enough Items:** `19.71.0.470` → `19.76.1.481`
+- **LDLib2:** `2.2.46.a` → `2.2.47`
+- **Let's Do Bakery:** `2.1.11` → `2.1.12`
+- **Let's Do Blooming Nature:** `1.1.12` → `1.1.13`
+- **Let's Do Brewery:** `2.1.13` → `2.1.14`
+- **Let's Do Candlelight:** `2.1.15` → `2.1.16`
+- **Let's Do Farm & Charm:** `1.1.29` → `1.1.30`
+- **Let's Do Furniture:** `1.1.10` → `1.1.11`
+- **Let's Do Meadow:** `1.4.10` → `1.4.11`
+- **Let's Do Wilder Nature:** `1.1.8` → `1.1.9`
+- **Lightspeed:** `2.0.6hotfix` → `2.0.7hotfix`
+- **Moonlight Lib:** `3.8.3` → `3.8.5`
+- **OctoLib:** `0.6.3.2` → `0.6.3.3`
+- **Offgrid:** `1.0.6` → `1.0.7`
+- **Optimized Block Entities:** `1.2.13` → `1.2.15`
+- **Particle Effects:** `1.6.0` → `1.7.0`
+- **Punchy Moves:** `1.0.9` → `1.0.9b`
+- **Quick Pack:** `1.5.1` → `1.5.2`
+- **Reese's Sodium Options:** `2.2.4` → `2.2.6`
+- **Right Click Harvest:** `4.7.1` → `4.7.2`
+- **Scholar:** `1.2.10` → `1.2.11`
+- **Sophisticated Backpacks:** `3.26.22.2257` → `3.26.23.2263`
+- **Sophisticated Core:** `1.5.39.2489` → `1.5.43.2504`
+- **Sophisticated Storage:** `1.6.20.2239` → `1.6.22.2244`
+- **Sophisticated Storage Create Integration:** `0.1.23.246` → `0.1.24.252`
+- **Supplementaries:** `4.1.3` → `4.1.4`
+- **TRMT:** `0.5.1` → `0.6`
+- **WorldWeaver:** `21.0.31` → `21.0.32`
+- **Youkai's Feasts:** `1.1.2` → `1.1.3`
+- **Zeta:** `1.1-40` → `1.1-41`
+
+*Guten Wind und sanfte Landungen. Wir sehen uns am Himmel!*
+*Tim*
+
 ## 1.4.0: Bait & Barrel (2026-11-20)
 
 *Ahoi, Farbounder! Wirf die Angel aus, lass ein Fass gären, koche mit eigenen Händen und tanke das Schiff an einer richtigen Zapfsäule. Die Kombüse ist voller geworden, das Questbuch länger und die Küchenregale aufgeräumter.*

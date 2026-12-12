@@ -1,0 +1,8 @@
+A small patch for smoother defaults on the client.
+
+CONFIG CHANGES
+
+Client defaults
+- SeeU: maximum render distance 2033 blocks (was 4272) and animation distance 651 (was 2032).
+- Sodium: chunk building is deferred always (was zero frames).
+- Gnetum: the config is shipped, the HUD update spreading stays on.

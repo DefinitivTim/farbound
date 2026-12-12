@@ -1,0 +1,32 @@
+A small patch that opens the view to the horizon and tidies up a few packs and tabs.
+
+NEW ARRIVALS
+
+- Distant Horizons 3.3.3: draws far-away terrain at reduced detail, so you can see much further than the normal render distance.
+- Distant Horizons SeedGen 0.9.1: an add-on for Distant Horizons that works with the world seed.
+- EMI Recipe Sharing 1.0.4: an EMI add-on that lets you share recipes in chat.
+
+UNDER THE HOOD
+
+- Complementary Reimagined and Complementary Unbound r5.10 are no longer shipped as separate downloads.
+- The stack groups of REMI were reworked.
+- The copper lanterns of Copper Overthrow are removed, because they duplicated existing ones.
+- Tab Tailor got tabs for Trade Works and Fetzi's Displays.
+- The default config of Iris is no longer shipped.
+
+CONFIG CHANGES
+
+New options from updated mods
+- Punchy Moves: new face options.
+- Fetzi's Displays: new option for a chat message.
+
+New configs
+- Distant Horizons: a render radius of 256 chunks, medium quality and rendering off by default.
+
+MOD SHELF
+
+3 mods were updated.
+
+- Bandwidth Optimizer: 5.10.33.160 → 5.10.33.161
+- GeckoLib: 4.9.5 → 4.9.6
+- Moonlight: 3.8.5 → 3.9.0

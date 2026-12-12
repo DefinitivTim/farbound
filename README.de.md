@@ -29,8 +29,8 @@
 4. Beim ersten Start die Quest-Mods über die Buttons im Startbildschirm herunterladen und neu starten. Sie dürfen nicht im Modrinth-Pack mitgeliefert werden.
 
 **Gut zu wissen**
-- **RAM:** mindestens 8 GB.
-- **Shader:** optional. Fahrzeuge aus Create: Aeronautics können mit Iris-Shadern Darstellungsfehler zeigen, siehe [Troubleshooting](https://github.com/DefinitivTim/farbound/wiki/Troubleshooting).
+- **RAM:** mindestens 8 GB, 12 GB wenn du Distant Horizons einschaltest.
+- **Shader:** optional, mit den Presets Low, Medium und High. Fahrzeuge aus Create: Aeronautics können mit Iris-Shadern Darstellungsfehler zeigen, siehe [Troubleshooting](https://github.com/DefinitivTim/farbound/wiki/Troubleshooting).
 - **Updates:** Sichere deine Welten vor jedem Update.
 
 ## Weiterführende Infos

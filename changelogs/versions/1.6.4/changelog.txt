@@ -1,0 +1,13 @@
+A quick patch that puts the default settings back where they belong.
+
+FIXED
+
+- The folder of default settings that was removed in 1.6.3 was removed by mistake. It is back: default options, server list, Distant Horizons and Iris defaults and the copies of the shader presets.
+
+CONFIG CHANGES
+
+- No config changes in this version.
+
+MOD SHELF
+
+No mods were updated.

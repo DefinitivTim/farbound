@@ -38,8 +38,8 @@
 Other launchers are covered in the [Installation guide](https://github.com/DefinitivTim/farbound/wiki/Installation).
 
 **Good to know**
-- **RAM:** 8 GB minimum.
-- **Shaders:** optional. Create: Aeronautics vessels can show visual glitches with Iris shaders, see [Troubleshooting](https://github.com/DefinitivTim/farbound/wiki/Troubleshooting).
+- **RAM:** 8 GB minimum, 12 GB if you turn on Distant Horizons.
+- **Shaders:** optional, with Low, Medium and High presets. Create: Aeronautics vessels can show visual glitches with Iris shaders, see [Troubleshooting](https://github.com/DefinitivTim/farbound/wiki/Troubleshooting).
 - **Updates:** back up your worlds before updating.
 
 ## Documentation
@@ -69,7 +69,6 @@ Documentation, issue tracking and a few files the pack reads at runtime. The pac
 
 | Path | Purpose |
 |---|---|
-| `fancy_menu/` | Texts for the in-game menu. Do not rename. |
 | `changelogs/` | Version data for the in-game update checker |
 | `CHANGELOG.md`, `CHANGELOG.de.md` | What changed in each version |
 | `assets/` | Images and texts for this page and the pack |

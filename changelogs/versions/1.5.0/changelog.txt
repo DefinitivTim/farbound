@@ -1,0 +1,115 @@
+Important: Create Food is removed in this update. Its remaining food, ingredients and blocks will disappear from existing worlds and inventories. Please back up your worlds before updating.
+
+Ahoy, Farbounders! Hitch up, tie on and take the whole herd along. Trains got real weight, veins fall in one swing and the world is a little easier to find your way around.
+
+SETTING SAIL
+
+- Create: Towed. Tether animals and mobs to your vehicles with physics ropes and take them for a ride. Two ropes per creature by default.
+- Loconautics. Trains with real weight. They ride the tracks as physical vehicles, driven by a Bearing Axle that draws on your stress network, and Stations assemble regular Create trains too. Still in beta, so expect rough edges.
+- Biome Blends and Terralith Biome Saplings. More life at the edges of the world. Biome Blends is an early beta, so a backup before you update is doubly wise.
+- Veinminer. Sneak and mine a whole vein in one swing, up to 64 blocks by default. Enchanted Veinminer brings it as an enchantment.
+- A lighter load. Create Food, Tree Physics and Particle Rain leave the pack. See the note above before you update.
+
+NEW ARRIVALS
+
+- Create: Towed 1.3.0
+- Loconautics 0.1.3 BETA
+- Biome Blends and Terralith Biome Saplings
+- Biome Spy: much faster /locate and Nature Compass searches
+- Veinminer and Enchanted Veinminer
+- Let's Do Foundation: the shared library of the Let's Do mods
+
+UNDER THE HOOD
+
+- A new quest chapter, Hall of Fame, plus tweaks across most of the other chapters.
+- Food recipes were adjusted so everything stays craftable without Create Food: Farm & Charm, Cutting Board and wheat dough recipes, plus a script that unifies shared ingredients.
+- Deco Storage barrels, crates and trays can be filled with copper nuggets and emptied again.
+- The Small Airplane Engine and Radar Warning Receiver recipes were adjusted.
+- Several quest reward tables were reworked.
+- You can also read this changelog in game.
+
+FAREWELLS
+
+- Create Food
+- Tree Physics
+- Particle Rain
+- Fresh Compats resource pack
+- Supplemental Patches shader add-on
+
+CONFIG CHANGES
+
+Server
+- Create: Towed: new config, a creature can carry up to 2 ropes.
+- Loconautics: Stations assemble both physics trains and regular Create trains (both on).
+
+Client defaults
+- REMI: the creative tab position is remembered.
+- Punchy: the Music Disc Maker boombox is excluded.
+- Foundation: short step-by-step tips appear at the top of the screen, each only once.
+- TRMT: the mipmap fix option is off.
+
+New options from updated mods
+- TRMT: new options for snow, free roaming and a path speed buff (on).
+
+New configs
+- Veinminer: at most 64 blocks per vein, sneaking required.
+- Create: Towed, Loconautics and Biome Blends.
+
+MOD SHELF
+
+51 mods were updated.
+
+- Amendments: 2.2.7 → 2.3.0
+- BCLib: 21.0.29 → 21.0.30
+- Better End: 21.0.39 → 21.0.40
+- Better Nether: 21.0.30 → 21.0.31
+- Climbable Ropes: 2.2.2 → 2.2.3
+- Collective: 8.87 → 8.88
+- Corn Expansion: 1.3.0 → 1.3.1
+- Create Aeronautics: Throwable Rope Connector: 0.5.0 → 0.5.1
+- Create Diesel Generators: 1.3.15 → 1.3.16
+- Create Nuclear: 2.0.1 → 2.0.2
+- Create Radar: 5.1.1 → 5.1.3
+- CreativeCore: 2.13.54 → 2.13.56
+- Diegesis: 1.0.0-beta.14 → 1.0.0-beta.19.3
+- Entity Culling: 1.12.1 → 1.12.2
+- Fancy World Animations: 1.3.7-patch.2 → 1.3.10
+- FancyMenu: 3.10.0 → 3.11.0
+- Fruits Delight: 1.2.14 → 1.2.14+2
+- GeckoLib: 4.9.3 → 4.9.4
+- Hands-On Delight: 1.6.1 → 1.7.2
+- HAPI: 1.1.3 → 1.2.0
+- Hybrid Birds: 1.3.3 → 1.3.4
+- Just Enough Items: 19.71.0.470 → 19.76.1.481
+- LDLib2: 2.2.46.a → 2.2.47
+- Let's Do Bakery: 2.1.11 → 2.1.12
+- Let's Do Blooming Nature: 1.1.12 → 1.1.13
+- Let's Do Brewery: 2.1.13 → 2.1.14
+- Let's Do Candlelight: 2.1.15 → 2.1.16
+- Let's Do Farm & Charm: 1.1.29 → 1.1.30
+- Let's Do Furniture: 1.1.10 → 1.1.11
+- Let's Do Meadow: 1.4.10 → 1.4.11
+- Let's Do Wilder Nature: 1.1.8 → 1.1.9
+- Lightspeed: 2.0.6hotfix → 2.0.7hotfix
+- Moonlight Lib: 3.8.3 → 3.8.5
+- OctoLib: 0.6.3.2 → 0.6.3.3
+- Offgrid: 1.0.6 → 1.0.7
+- Optimized Block Entities: 1.2.13 → 1.2.15
+- Particle Effects: 1.6.0 → 1.7.0
+- Punchy Moves: 1.0.9 → 1.0.9b
+- Quick Pack: 1.5.1 → 1.5.2
+- Reese's Sodium Options: 2.2.4 → 2.2.6
+- Right Click Harvest: 4.7.1 → 4.7.2
+- Scholar: 1.2.10 → 1.2.11
+- Sophisticated Backpacks: 3.26.22.2257 → 3.26.23.2263
+- Sophisticated Core: 1.5.39.2489 → 1.5.43.2504
+- Sophisticated Storage: 1.6.20.2239 → 1.6.22.2244
+- Sophisticated Storage Create Integration: 0.1.23.246 → 0.1.24.252
+- Supplementaries: 4.1.3 → 4.1.4
+- TRMT: 0.5.1 → 0.6
+- WorldWeaver: 21.0.31 → 21.0.32
+- Youkai's Feasts: 1.1.2 → 1.1.3
+- Zeta: 1.1-40 → 1.1-41
+
+Fair winds and soft landings. See you in the skies!
+Tim

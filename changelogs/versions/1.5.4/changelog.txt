@@ -1,0 +1,32 @@
+A small patch for a rainy window and a version number that finally tells the truth.
+
+FIXED
+
+- The update check reported 1.5.0 in every version from 1.5.1 to 1.5.3. It shows the correct version again.
+
+NEW ARRIVALS
+
+- Weather Glass 0.6.2: rain runs down your windows, frost and snowflakes settle on the glass when it is cold, and sand collects after dust storms in dry biomes.
+
+UNDER THE HOOD
+
+- Greased Gears 0.8.0 speeds up dynamic lights: Sodium Dynamic Lights now sorts light sources by chunk section and remembers the light of a block position for the rest of the frame, so a lookup only checks nearby sources.
+- Greased Gears also makes Sophisticated Backpacks read a backpack's render data once per change instead of twice per frame.
+- Weather Glass ships inside the pack files instead of as a download.
+
+CONFIG CHANGES
+
+New options from updated mods
+- Greased Gears: spatial index and frame cache for dynamic lights and the backpack render cache are on, the dynamic light check mode is off.
+
+New configs
+- Weather Glass: breath fogs cold glass, dust storms are on a medium level and other mods' glass is found automatically.
+
+MOD SHELF
+
+4 mods were updated.
+
+- Diegesis: 1.0.0-beta.19.3 → 1.0.0-beta.19.4
+- Greased Gears: 0.7.0 → 0.8.0
+- Hexalia: 1.3.8.2 → 1.3.8.3
+- Lightspeed: 2.0.7hotfix → 2.0.7hotfix3

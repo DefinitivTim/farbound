@@ -1,0 +1,101 @@
+Important: The lightning rods of Friends & Foes are removed in this update, because Vanilla Backport already brings its own. They will disappear from existing worlds and inventories. Please back up your worlds before updating.
+
+Ahoy, Farbounders! Fire up the thrusters, pick the shaders that fit your machine and read the world off a display. The quest book grew again, and the pack now runs on NeoForge 21.1.268.
+
+SETTING SAIL
+
+- Create Propulsion 2.0. Thrusters got a big rework: the plume can be drawn as particles, with a shader or as a blocky voxel plume, thrust was retuned, and the new tablet apps can show camera feeds.
+- Farbound shader presets. Three ready-made looks, Low, Medium and High, built on Complementary Reimagined and Euphoria Patches. Medium is the new default.
+- New mods. Fetzi's Displays, Trade Works, Better Beacons, Hands-On Let's Do and Bandwidth Optimizer join the pack.
+- 15 new quests. Among them Bogie Nights, Let There Be Light, Laser Focus and Power Up, spread over several chapters. Grand Designs, Overland, Skyward, Supply Chain, Through the Flames and Where It Begins got a polish.
+
+NEW ARRIVALS
+
+- Farbound shader presets: Low, Medium and High
+- Fetzi's Displays 1.1.1
+- Trade Works 1.0.8
+- Better Beacons 2.1.1
+- Hands-On Let's Do 1.3.2
+- Bandwidth Optimizer 5.10.33.160
+- Cerbon's API 1.3.0: a library for other mods
+- Friends & Foes 5.0.6 brings the Barnacle
+
+UNDER THE HOOD
+
+- The pack now needs NeoForge 21.1.268 (was 21.1.266).
+- Create's saw no longer works as a stonecutter.
+- The Farm & Charm flour, onion and tomato bags now need string.
+- Several cast mould recipes of Create Big Cannons and its autocannon add-on were reworked.
+- Recipe tweaks for furniture, paths and a few other mods.
+- Greased Gears 0.8.1: Sodium's chunk builder threads use the dynamic light index too, so rebuilding chunks with moving lights is faster.
+- Leftover caches and generated data are no longer shipped inside the pack.
+
+FAREWELLS
+
+- Wither Spawn Animation
+- The lightning rods of Friends & Foes, Vanilla Backport keeps its own
+
+CONFIG CHANGES
+
+Server
+- Create: the saw does not work as a stonecutter (off).
+- Friends & Foes: lightning rod oxidation is off, the Barnacle spawns with weight 4.
+- Create Propulsion: thruster and fuel values retuned for version 2.0.
+
+Client defaults
+- Iris: the default shader is Farbound Medium Preset.
+- Create Propulsion: thruster plumes are drawn as particles by default.
+- REMI: categorized tag pages are off.
+- Copper Overthrow: the goggles overlay is on.
+- Greased Gears: the chunk builder uses the dynamic light index (on).
+
+New options from updated mods
+- Create Railways Navigator: option to use the computer's clipboard (off) and an experimental path cost fix (off).
+- Amendments: new options for the jukebox disc spin and the selection animation.
+
+New configs
+- Bandwidth Optimizer, Better Beacons, Fetzi's Displays and Hands-On Let's Do.
+
+MOD SHELF
+
+36 mods were updated.
+
+- Amendments: 2.3.0 → 2.3.2
+- BadOptimizations: 2.4.1 → 3.0.1
+- BCLib: 21.0.30 → 21.0.31
+- Controlling: 19.0.5 → 19.0.7
+- Copper Overthrow: 1.0.2 → 1.1.0
+- Create Connected: 1.3.3 → 1.3.4
+- Create Lazy Tick: 2.7.33 → 2.7.34
+- Create Propulsion: 1.1.5 → 2.0
+- Create Railways Navigator: 0.10.0 → 0.10.1
+- Create Ratatouille: 1.4.0 → 1.4.1
+- Entity Model Features: 3.3.12 → 3.3.15
+- Entity Texture Features: 7.2.7 → 7.2.8
+- Fancy Toasts: 1.5.1 → 1.6.0
+- Friends & Foes: 5.0.5 → 5.0.6
+- GeckoLib: 4.9.4 → 4.9.5
+- Greased Gears: 0.8.0 → 0.8.1
+- Hands-On Delight: 1.7.2 → 1.8.0
+- Immersive Melodies: 0.8.4 → 0.8.5
+- Just Enough Items: 19.76.1.481 → 19.76.1.484
+- LDLib2: 2.2.47 → 2.2.48
+- Lightspeed: 2.0.7hotfix3 → 2.0.14
+- ModernFix: 5.27.27 → 5.28.0
+- Modonomicon: 1.123.1 → 1.123.2
+- Oh The Biomes We've Gone: 2.6.3 → 2.6.4
+- Optimized Block Entities: 1.2.15 → 1.2.16
+- Petrol's Parts: 1.3.7 → 1.3.8
+- Petrolpark: 1.5.12 → 1.5.14
+- Random Optimization: 1.7.7 → 1.8.0
+- Smart Bounds: 1.0.0 → 1.1.0
+- Sophisticated Core: 1.5.43.2504 → 1.5.44.2506
+- Sophisticated Storage: 1.6.22.2244 → 1.6.24.2256
+- Sophisticated Storage Create Integration: 0.1.24.252 → 0.1.25.260
+- Sophisticated Storage In Motion: 0.10.38.395 → 0.10.39.401
+- Take a Seat: 1.0.4 → 1.0.5
+- VB Compat: 2.3 → 2.4
+- WorldWeaver: 21.0.32 → 21.0.34
+
+Fair winds and soft landings. See you in the skies!
+Tim

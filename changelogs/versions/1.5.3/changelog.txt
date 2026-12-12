@@ -1,0 +1,16 @@
+A tiny patch to tidy up an export slip and bring two info mods up to date.
+
+FIXED
+
+- Extra Quests slipped into 1.5.2 by mistake. It is removed again.
+
+CONFIG CHANGES
+
+- No config changes in this version.
+
+MOD SHELF
+
+2 mods were updated.
+
+- Advanced Core Info: 1.5.0 → 1.6.0
+- Advanced Loot Info: 2.5.0 → 2.6.0

@@ -46,7 +46,7 @@ The **YUNG's Better** series rebuilds vanilla structures, while **Dungeons Arise
 
 ## Home: building and hobbies
 
-Furniture from **Handcrafted**, the **Macaw's** series, **Let's Do Furniture** and **Interiors**, timber frames from **Hearth and Timber**, pottery, **Beautify**, **Chipped** for block variety, photography with **Exposure** (and polaroids), televisions and cameras with **Vista**, a sawmill and more wood variants with **Woodworks**, rain and frost on your windows with **Weather Glass**, instruments with **Immersive Melodies**, sleeping bags and hammocks from **Comforts**, folk witchcraft from **Hexalia**, and an ambient audio stack with **Ambient Sounds** and **Sound Physics Remastered**.
+Furniture from **Handcrafted**, the **Macaw's** series, **Let's Do Furniture** and **Interiors**, timber frames from **Hearth and Timber**, pottery, **Beautify**, **Chipped** for block variety, photography with **Exposure** (and polaroids), a large collection of mob heads with **All The Heads**, televisions and cameras with **Vista**, a sawmill and more wood variants with **Woodworks**, rain and frost on your windows with **Weather Glass**, instruments with **Immersive Melodies**, sleeping bags and hammocks from **Comforts**, folk witchcraft from **Hexalia**, and an ambient audio stack with **Ambient Sounds** and **Sound Physics Remastered**.
 
 ## Survival and comfort
 
@@ -70,4 +70,4 @@ A few small mods are written for the pack by its author: **Duct Tape**, **Fanfar
 
 ## Performance and polish
 
-A full optimization stack: **Sodium**, **Lithium**, **ModernFix**, **C2ME**, **FerriteCore**, **EntityCulling**, **ImmediatelyFast** and more, plus **Distant Horizons** with **DH Turbo** and **SSRD** for a far view (off by default), **Bandwidth Optimizer**, **Iris** for shader support with the Farbound Low, Medium and High presets (with caveats, see [[Troubleshooting]]) and quality-of-life mods like **EMI** (recipe browser) and **Jade** (block info). See [[Performance and Settings]].
+A full optimization stack: **Sodium**, **Lithium**, **ModernFix**, **C2ME**, **FerriteCore**, **EntityCulling**, **ImmediatelyFast**, **Lazyyyyy** (less work at startup) and more, plus **Distant Horizons** with **DH Turbo** and **SSRD** for a far view (off by default), **Bandwidth Optimizer**, **Iris** for shader support with the Farbound Low, Medium and High presets (with caveats, see [[Troubleshooting]]) and quality-of-life mods like **EMI** (recipe browser) and **Jade** (block info). See [[Performance and Settings]].

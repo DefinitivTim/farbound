@@ -1,3 +1,104 @@
+## 1.7.3 (2026-12-18)
+
+*A patch with fresh faces, a big tune-up from Greased Gears and a long list of mod updates.*
+
+### 🎁 New Arrivals
+- All The Heads 21.1.2: a large collection of mob heads
+- Lazyyyyy 0.16.3: reduces work at game startup, for example by creating entity renderers only when they are first needed
+- Clayworks 4.0.4
+- Distant Thunders 1.6.2
+- GBF 1.1.0
+- Veil 4.6.0, WaterMedia 3.0.4 with WaterMedia Binaries, Preloading Tricks 4.0.0, Akilib 0.5.0 and Kotlin for Forge 2.20.2: libraries for other mods
+
+### 🔧 Under the Hood
+- Greased Gears 0.14.1 adds many more performance fixes, now grouped per mod in its config. Among others they cover Distant Horizons together with Iris, Accessories, Create balloons and hypertubes, Diegesis, FancyMenu, Sable, Vista and Wakes.
+- Fancy World Animations ships inside the pack files instead of as a download.
+- Euphoria Patcher 1.11.7: the Farbound shader presets and both Complementary variants were updated with it.
+- Woodworks chests can be turned into Sophisticated Chests with a lever, like the Quark chests.
+- The script that dropped the contents of backpacks on death was removed.
+- The Fresh Animations extensions moved to 1.10.3.
+
+### ⚙️ Config Changes
+**Server**
+- Starcatcher: the fishing minigame has an on/off option, and the vanilla fishing rod is disabled.
+- VS Fluid Link: a new setting for the distance at which a link breaks (10 blocks).
+- DH Turbo: it uses 8 threads and does not share world generation.
+
+**Client defaults**
+- Vista: the render distance is 32, the resolution scale is 4 and 2 viewed chunks are sent.
+- Create: the config buttons in the main menu and the pause menu are off.
+- Moonlight: the custom config screen is off, and configs of other mods are no longer converted.
+
+**New options from updated mods**
+- Greased Gears: many new options, all on, grouped per mod.
+- Foundation: info about the Wine Cooler and the Toy Brick while you look at them (on).
+- Flerovium: options for the sound distance cull (off) and for miscellaneous optimizations (on).
+
+**New configs**
+- All The Heads, Beach Party, Clayworks, Create Flight Control, Distant Horizons, Distant Thunders, GBF, Hearth & Timber, Iris, Lazyyyyy and WaterMedia.
+
+### 📦 Mod Shelf
+58 mods were updated.
+
+- **Advanced Core Info:** `1.6.0` → `1.7.0`
+- **Advanced Loot Info:** `2.6.0` → `3.0.0`
+- **Ambient Sounds:** `6.3.12` → `6.4.0`
+- **Asphodel API:** `1.4.3` → `1.4.5`
+- **BCLib:** `21.0.33` → `21.0.35`
+- **Better End:** `21.0.43` → `21.0.44`
+- **Better Nether:** `21.0.34` → `21.0.35`
+- **Blueprint:** `8.2.2` → `8.2.5`
+- **Cloth Config:** `15.0.140` → `15.0.166`
+- **Collective:** `8.95` → `9.2`
+- **Continuity:** `3.0.13` → `3.0.15`
+- **Create Aeronautics Toolgun:** `0.3.9` → `0.4.0`
+- **Create Better FPS:** `1.1.5` → `1.1.6`
+- **Create Flight Control:** `0.8.5` → `0.9.0`
+- **CreativeCore:** `2.13.58` → `2.13.59`
+- **CWB:** `5.0.0` → `5.0.1`
+- **DH Turbo:** `1.6.5` → `1.6.6`
+- **Diegesis:** `1.0.0-beta.25` → `1.0.0-beta.27`
+- **Drip Sounds:** `0.5.2` → `0.6.4`
+- **Entity Texture Features:** `7.2.9` → `7.2.10`
+- **Euphoria Patcher:** `1.11.6` → `1.11.7`
+- **Fancy World Animations:** `1.3.10-patch.1` → `1.3.16-patch.1`
+- **Fast Paintings:** `1.3.1` → `1.3.2`
+- **Flerovium:** `1.1.2` → `1.2.1`
+- **Friends & Foes:** `5.0.7` → `5.0.8`
+- **Fusion:** `1.3.17` → `1.3.18`
+- **Greased Gears:** `0.9.2` → `0.14.1`
+- **Iceberg:** `1.3.2` → `1.3.3`
+- **Immersive Armor HUD:** `1.0.1` → `2.0.0`
+- **Immersive Lanterns:** `1.0.6` → `2.0.1`
+- **Iron's Lib:** `2.4.0` → `2.5.0`
+- **Ixeris:** `4.7.0` → `4.7.1`
+- **LDLib2:** `2.2.49` → `2.2.51`
+- **Let's Do Alpine Whispers:** `1.0.4` → `1.0.5`
+- **Let's Do Beach Party:** `2.1.5` → `2.1.7`
+- **Let's Do Foundation:** `1.1.0` → `1.1.1`
+- **Let's Do Hearth & Timber:** `1.0.5` → `1.0.7`
+- **Let's Do Meadow:** `1.4.11` → `1.4.12`
+- **Mezz Config:** `0.7.3` → `0.7.4`
+- **Moonlight:** `3.9.5` → `3.9.6`
+- **Redirected:** `2.0.0` → `2.0.1`
+- **Reese's Sodium Options:** `2.2.6` → `2.2.9`
+- **REMI:** `4.9.3` → `4.10.0`
+- **Sign Plates:** `1.1.2` → `1.2.1`
+- **Sodium:** `0.8.13` → `0.8.15`
+- **Sodium Dynamic Lights:** `1.0.10` → `2.0.2`
+- **Sodium Extra:** `0.9.5` → `0.9.7`
+- **Starcatcher:** `5.0` → `5.4`
+- **Starter Kit:** `9.1` → `9.2`
+- **SuperMartijn642's Core Lib:** `1.1.27` → `1.1.28.1`
+- **Supplementaries:** `4.1.6` → `4.1.7`
+- **Trashcans:** `1.1.2` → `1.1.3`
+- **txnilib:** `1.0.24` → `2.1.0`
+- **Veil Bonk:** `0.3.2` → `0.3.4`
+- **Vista:** `6.0.4` → `6.1.0`
+- **VS Sable Hose Connectors:** `0.2.2` → `0.2.3`
+- **Woodworks:** `4.0.2` → `4.1.1`
+- **WorldWeaver:** `21.0.36` → `21.0.37`
+
 ## 1.7.2 (2026-12-12)
 
 *A patch that sends the ragdolls home, trims some render work and brings a stack of mods up to date.*
@@ -33,7 +134,7 @@
 - **Diegesis:** `1.0.0-beta.24` → `1.0.0-beta.25`
 - **Drippy Loading Screen:** `3.2.0` → `3.2.1`
 - **Fast IP Ping:** `1.0.12` → `1.0.13`
-- **FWA:** `1.3.10` → `1.3.10-patch.1`
+- **Fancy World Animations:** `1.3.10` → `1.3.10-patch.1`
 - **Greased Gears:** `0.9.0` → `0.9.2`
 - **Hands-On Delight:** `1.9.1` → `1.10.0`
 - **Hands-On Let's Do:** `1.3.3` → `1.3.4`

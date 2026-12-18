@@ -2,6 +2,107 @@
 
 Alle wichtigen Änderungen an Farbound, neueste Version zuerst. Diese deutsche Fassung beginnt bei 1.1.1. Ältere Versionen findest du im englischen [CHANGELOG](CHANGELOG.md). Sichere vor jedem Update deine Welten.
 
+## 1.7.3 (2026-12-18)
+
+*Ein Patch mit frischen Gesichtern, einer großen Optimierungsrunde von Greased Gears und einer langen Liste an Mod-Updates.*
+
+### Neu an Bord
+- All The Heads 21.1.2: eine große Sammlung von Mob-Köpfen
+- Lazyyyyy 0.16.3: verringert die Arbeit beim Spielstart, zum Beispiel indem Entity-Renderer erst beim ersten Gebrauch erzeugt werden
+- Clayworks 4.0.4
+- Distant Thunders 1.6.2
+- GBF 1.1.0
+- Veil 4.6.0, WaterMedia 3.0.4 mit WaterMedia Binaries, Preloading Tricks 4.0.0, Akilib 0.5.0 und Kotlin for Forge 2.20.2: Bibliotheken für andere Mods
+
+### Unter der Haube
+- Greased Gears 0.14.1 bringt viele weitere Performance-Korrekturen, in der Config jetzt pro Mod gruppiert. Sie betreffen unter anderem Distant Horizons zusammen mit Iris, Accessories, Create-Ballons und -Hypertubes, Diegesis, FancyMenu, Sable, Vista und Wakes.
+- Fancy World Animations wird in den Pack-Dateien statt als Download geliefert.
+- Euphoria Patcher 1.11.7: Die Farbound-Shader-Presets und beide Complementary-Varianten wurden damit aktualisiert.
+- Woodworks-Truhen lassen sich wie die Quark-Truhen mit einem Hebel in Sophisticated Chests verwandeln.
+- Das Skript, das beim Tod den Inhalt von Rucksäcken fallen ließ, wurde entfernt.
+- Die Fresh-Animations-Erweiterungen sind auf 1.10.3 gewechselt.
+
+### Config-Änderungen
+**Server**
+- Starcatcher: Das Angel-Minispiel lässt sich ein- und ausschalten, und die normale Angel ist deaktiviert.
+- VS Fluid Link: neue Einstellung für die Entfernung, ab der eine Verbindung reißt (10 Blöcke).
+- DH Turbo: nutzt 8 Threads und teilt sich die Weltgenerierung nicht.
+
+**Client-Standards**
+- Vista: Die Renderdistanz ist 32, die Auflösungsskala 4, und 2 betrachtete Chunks werden gesendet.
+- Create: Die Config-Buttons im Hauptmenü und im Pausenmenü sind aus.
+- Moonlight: Der eigene Config-Bildschirm ist aus, und die Configs anderer Mods werden nicht mehr umgewandelt.
+
+**Neue Optionen aus aktualisierten Mods**
+- Greased Gears: viele neue Optionen, alle an, pro Mod gruppiert.
+- Foundation: Infos zum Wine Cooler und zum Toy Brick, während du sie ansiehst (an).
+- Flerovium: Optionen für das Culling der Schalldistanz (aus) und für verschiedene Optimierungen (an).
+
+**Neue Configs**
+- All The Heads, Beach Party, Clayworks, Create Flight Control, Distant Horizons, Distant Thunders, GBF, Hearth & Timber, Iris, Lazyyyyy und WaterMedia.
+
+### Mod-Regal
+58 Mods wurden aktualisiert.
+
+- **Advanced Core Info:** `1.6.0` → `1.7.0`
+- **Advanced Loot Info:** `2.6.0` → `3.0.0`
+- **Ambient Sounds:** `6.3.12` → `6.4.0`
+- **Asphodel API:** `1.4.3` → `1.4.5`
+- **BCLib:** `21.0.33` → `21.0.35`
+- **Better End:** `21.0.43` → `21.0.44`
+- **Better Nether:** `21.0.34` → `21.0.35`
+- **Blueprint:** `8.2.2` → `8.2.5`
+- **Cloth Config:** `15.0.140` → `15.0.166`
+- **Collective:** `8.95` → `9.2`
+- **Continuity:** `3.0.13` → `3.0.15`
+- **Create Aeronautics Toolgun:** `0.3.9` → `0.4.0`
+- **Create Better FPS:** `1.1.5` → `1.1.6`
+- **Create Flight Control:** `0.8.5` → `0.9.0`
+- **CreativeCore:** `2.13.58` → `2.13.59`
+- **CWB:** `5.0.0` → `5.0.1`
+- **DH Turbo:** `1.6.5` → `1.6.6`
+- **Diegesis:** `1.0.0-beta.25` → `1.0.0-beta.27`
+- **Drip Sounds:** `0.5.2` → `0.6.4`
+- **Entity Texture Features:** `7.2.9` → `7.2.10`
+- **Euphoria Patcher:** `1.11.6` → `1.11.7`
+- **Fancy World Animations:** `1.3.10-patch.1` → `1.3.16-patch.1`
+- **Fast Paintings:** `1.3.1` → `1.3.2`
+- **Flerovium:** `1.1.2` → `1.2.1`
+- **Friends & Foes:** `5.0.7` → `5.0.8`
+- **Fusion:** `1.3.17` → `1.3.18`
+- **Greased Gears:** `0.9.2` → `0.14.1`
+- **Iceberg:** `1.3.2` → `1.3.3`
+- **Immersive Armor HUD:** `1.0.1` → `2.0.0`
+- **Immersive Lanterns:** `1.0.6` → `2.0.1`
+- **Iron's Lib:** `2.4.0` → `2.5.0`
+- **Ixeris:** `4.7.0` → `4.7.1`
+- **LDLib2:** `2.2.49` → `2.2.51`
+- **Let's Do Alpine Whispers:** `1.0.4` → `1.0.5`
+- **Let's Do Beach Party:** `2.1.5` → `2.1.7`
+- **Let's Do Foundation:** `1.1.0` → `1.1.1`
+- **Let's Do Hearth & Timber:** `1.0.5` → `1.0.7`
+- **Let's Do Meadow:** `1.4.11` → `1.4.12`
+- **Mezz Config:** `0.7.3` → `0.7.4`
+- **Moonlight:** `3.9.5` → `3.9.6`
+- **Redirected:** `2.0.0` → `2.0.1`
+- **Reese's Sodium Options:** `2.2.6` → `2.2.9`
+- **REMI:** `4.9.3` → `4.10.0`
+- **Sign Plates:** `1.1.2` → `1.2.1`
+- **Sodium:** `0.8.13` → `0.8.15`
+- **Sodium Dynamic Lights:** `1.0.10` → `2.0.2`
+- **Sodium Extra:** `0.9.5` → `0.9.7`
+- **Starcatcher:** `5.0` → `5.4`
+- **Starter Kit:** `9.1` → `9.2`
+- **SuperMartijn642's Core Lib:** `1.1.27` → `1.1.28.1`
+- **Supplementaries:** `4.1.6` → `4.1.7`
+- **Trashcans:** `1.1.2` → `1.1.3`
+- **txnilib:** `1.0.24` → `2.1.0`
+- **Veil Bonk:** `0.3.2` → `0.3.4`
+- **Vista:** `6.0.4` → `6.1.0`
+- **VS Sable Hose Connectors:** `0.2.2` → `0.2.3`
+- **Woodworks:** `4.0.2` → `4.1.1`
+- **WorldWeaver:** `21.0.36` → `21.0.37`
+
 ## 1.7.2 (2026-12-12)
 
 *Ein Patch, der die Ragdolls nach Hause schickt, etwas Render-Arbeit spart und einen Stapel Mods auf den neuesten Stand bringt.*
@@ -37,7 +138,7 @@ Alle wichtigen Änderungen an Farbound, neueste Version zuerst. Diese deutsche F
 - **Diegesis:** `1.0.0-beta.24` → `1.0.0-beta.25`
 - **Drippy Loading Screen:** `3.2.0` → `3.2.1`
 - **Fast IP Ping:** `1.0.12` → `1.0.13`
-- **FWA:** `1.3.10` → `1.3.10-patch.1`
+- **Fancy World Animations:** `1.3.10` → `1.3.10-patch.1`
 - **Greased Gears:** `0.9.0` → `0.9.2`
 - **Hands-On Delight:** `1.9.1` → `1.10.0`
 - **Hands-On Let's Do:** `1.3.3` → `1.3.4`

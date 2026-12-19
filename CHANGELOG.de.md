@@ -2,6 +2,41 @@
 
 Alle wichtigen Änderungen an Farbound, neueste Version zuerst. Diese deutsche Fassung beginnt bei 1.1.1. Ältere Versionen findest du im englischen [CHANGELOG](CHANGELOG.md). Sichere vor jedem Update deine Welten.
 
+## 1.7.4 (2026-12-19)
+
+*Ein kleiner Patch mit einer Runde Mod-Updates und eingeschaltetem GPUTape.*
+
+### Unter der Haube
+- Afterburner wird in den Pack-Dateien statt als Download geliefert.
+- GPUTape ist jetzt aktiv. Vorher wurde es ausgeschaltet geliefert.
+
+### Config-Änderungen
+**Server**
+- Create Flight Control: Der Brass Accumulator hat eigene U-Boot-Rumpfwerte (maximale Wassertiefe 77).
+
+**Neue Optionen aus aktualisierten Mods**
+- Sophisticated Core: Die Liste deaktivierter Items ist standardmäßig leer, und die alte Liste aktivierter Items entfällt.
+
+### Mod-Regal
+16 Mods wurden aktualisiert.
+
+- **Amendments:** `2.3.6` → `2.3.7`
+- **Collective:** `9.2` → `9.3`
+- **Create Flight Control:** `0.9.0` → `0.9.1`
+- **DH Turbo:** `1.6.6` → `1.6.7`
+- **Diegesis:** `1.0.0-beta.27` → `1.0.0-beta.28`
+- **Fancy Toasts:** `1.6.0` → `1.6.1`
+- **Hands-On Delight:** `1.10.0` → `1.10.1`
+- **Lootr:** `1.11.38.127` → `1.11.38.128`
+- **Mezz Config:** `0.7.4` → `0.7.5`
+- **Modonomicon:** `1.123.3` → `1.123.4`
+- **Particle Effects:** `1.7.0` → `2.0.0`
+- **Reflex:** `1.2.0` → `1.2.1`
+- **Sophisticated Core:** `1.5.49.2524` → `1.5.51.2541`
+- **Sophisticated Storage:** `1.6.28.2278` → `1.6.30.2280`
+- **SuperMartijn642's Core Lib:** `1.1.28.1` → `1.1.29`
+- **Wakes:** `1.4.1` → `1.4.2`
+
 ## 1.7.3 (2026-12-18)
 
 *Ein Patch mit frischen Gesichtern, einer großen Optimierungsrunde von Greased Gears und einer langen Liste an Mod-Updates.*

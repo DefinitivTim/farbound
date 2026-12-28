@@ -2,6 +2,230 @@
 
 Alle wichtigen Änderungen an Farbound, neueste Version zuerst. Diese deutsche Fassung beginnt bei 1.1.1. Ältere Versionen findest du im englischen [CHANGELOG](CHANGELOG.md). Sichere vor jedem Update deine Welten.
 
+## 1.8.0: Sorted & Wired (2026-12-28)
+
+*Hallo, Farbounder! Alles hat jetzt seinen Platz: Das Kreativ-Inventar ist in 41 Tabs nach Zweck sortiert, 26 neue Quests führen dich durch Computer, Stromleitungen und Pferde, und eine Handvoll neuer Mods kommt ins Pack. Obendrein haben 41 Mods ein Update bekommen.*
+
+### Segel setzen
+- **Ein sortiertes Kreativ-Inventar.** 41 neue Farbound-Tabs gruppieren Blöcke und Items nach Zweck, zum Beispiel Create, Kitchen, Trains & Coasters und Redstone, Displays & Computers. Jeder Tab ist in Abschnitte mit Titeln unterteilt.
+- **26 neue Quests.** Bleeding Edge, Megawatt, Overland und Supply Chain sind um 6, 5, 8 und 7 Quests gewachsen, darunter Fly by Wire, Big Red Button, Howdy, Partner und Logic Board.
+- **Neue Mods.** Papyrus, Create Radiologistics, Immersive Optimization, Async Particles, Sodium Leaf Culling und Display Works kommen ins Pack.
+- **Pferde und der Wrangler.** Icy's Better Horses ist auf 2.5.0 gesprungen, mit vielen neuen Fähigkeiten für Pferderassen, und die neuen Quests stellen den Wrangler vor, einen Pferdehändler im Dorf.
+
+### Neu an Bord
+- Create Radiologistics 1.2.0
+- Immersive Optimization 0.3.1
+- Async Particles 21.1.4.14
+- Sodium Leaf Culling 2.0.2
+- Papyrus 1.0.0: eine Config-Bibliothek für andere Mods
+- Display Works 1.20.0, in den Pack-Dateien mitgeliefert
+
+### Unter der Haube
+- Die Kreativ-Tabs wurden mit Tab Tailor neu gebaut. Die 41 Farbound-Tabs ersetzen die Tabs vieler Mods, und auch die Vanilla-Tabs wurden angepasst. Die Tab-Namen sind englisch.
+- Die REMI-Stack-Groups wurden aktualisiert: 31 Gruppen sind neu und 17 sind weggefallen.
+- Kupfer- und Eisendraht von Electroenergetics werden durch den Draht von Create: Power Grid ersetzt. Die Electroenergetics-Drähte verlieren ihre Rezepte und Draht-Tags, sodass Rezepte, die sie nutzten, jetzt Power-Grid-Draht nehmen. Beide Drähte sind im Rezeptbrowser ausgeblendet, was nur die Anzeige ändert.
+
+### Abschied
+- SuperMartijn642's Config Lib
+
+### Config-Änderungen
+**Server**
+- Icy's Better Horses: viele neue Rassenfähigkeiten (alle an) sowie Optionen für wilde Herden, Kastration und eine Todesnachricht für Pferde. Die Option für Hufstaub ist weg.
+- Amendments: Mobs, die ein Item aufheben, bleiben 600 Sekunden geladen (an), und Lohenfeuerbälle lassen sich wie Ghast-Feuerbälle wegschlagen.
+- Create Dragons Plus: Fehlende Rezepte zum Wachsen mit dem Deployer werden erzeugt (an), Bulk Washing kann Blöcke um eine Oxidationsstufe altern lassen (aus), und Mechanical Mixers färben Items mit Farbflüssigkeiten (an).
+- Oh The Biomes We've Gone: Schalter für die Asphodel Meadow, den Palisade Grove und die Tuscany Plains sowie für die Blumen auf den Ebenen.
+- Better Nether: Häufigkeitseinstellungen für seine Biome.
+
+**Client-Standards**
+- Sodium Leaf Culling steht auf Solid Aggressive.
+- Talking Heads: neue Animationseinstellungen für Kieferteilung, Nicken, Hüpfen und Quetschen.
+- Foundation: Menüs und das Rezeptbuch der Let's-Do-Mods nutzen detaillierte Texturen (an).
+- Sound Physics Remastered: Schallraten für die Vögel von Oh The Biomes We've Gone.
+
+**Neue Optionen aus aktualisierten Mods**
+- Immersive Optimization: Entitäten werden optimiert (an), Blockentitäten nicht (aus), und Culling nach Distanz, Tracking und Sichtfeld ist an.
+- Papyrus: Config-Dateien werden bei laufendem Spiel neu geladen (an), und Server-Configs lassen sich von einem Client aus bearbeiten.
+- Farm & Charm: Mozzarella stellt 3 Hungerpunkte wieder her, und ein Tooltip zeigt Infos zu Essen auf dem Herd (an).
+
+**Neue Configs**
+- Immersive Optimization, Papyrus und Sodium Leaf Culling.
+
+### Mod-Regal
+41 Mods wurden aktualisiert.
+
+- **Almost Unified:** `1.5.0` → `1.5.1`
+- **Amendments:** `2.3.7` → `2.3.8`
+- **Asphodel API:** `1.5.0` → `1.5.1`
+- **Bandwidth Optimizer:** `5.11.36.180` → `5.11.36.185`
+- **BCLib:** `21.0.35` → `21.0.37`
+- **Better End:** `21.0.44` → `21.0.47`
+- **Better Nether:** `21.0.35` → `21.0.36`
+- **CC: Tweaked:** `1.122.0` → `1.123.0`
+- **Create Coaster Seats:** `1.2` → `1.3`
+- **Create Dragons Plus:** `1.11.9` → `1.11.10`
+- **Diegesis:** `1.0.0-beta.30` → `1.0.0-beta.35`
+- **DnD Aero Compat:** `1.0.0` → `1.1.1`
+- **DragonLib:** `3.1.1` → `3.1.2`
+- **Fusion:** `1.3.18.1` → `1.3.20`
+- **Hands-On Delight:** `1.11.0` → `1.11.1`
+- **Hybrid Aquatic Starcatcher Compat:** `0.6.8` → `0.6.9`
+- **Icy's Better Horses:** `2.1.8` → `2.5.0`
+- **ImmediatelyFast:** `1.6.15` → `1.6.16`
+- **Kotlin for Forge:** `5.13.0` → `5.14.0`
+- **Lazyyyyy:** `0.16.4` → `0.16.5`
+- **LDLib2:** `2.2.52` → `2.2.53`
+- **Let's Do Alpine Whispers:** `1.0.6` → `1.0.7`
+- **Let's Do Farm & Charm:** `1.1.31` → `1.1.32`
+- **Let's Do Foundation:** `1.1.3` → `1.1.5`
+- **ModernFix:** `5.29.1` → `5.29.2`
+- **Moonlight:** `3.9.7` → `3.9.9`
+- **Oh The Biomes We've Gone:** `2.6.4` → `2.7.0`
+- **Reflex:** `2.1.5` → `2.1.6`
+- **Sodium Options API:** `2.2.0` → `2.2.1`
+- **Sophisticated Backpacks:** `3.26.27.2292` → `3.26.28.2310`
+- **Sophisticated Core:** `1.5.52.2544` → `1.5.55.2561`
+- **Sophisticated Storage:** `1.6.31.2284` → `1.6.32.2295`
+- **Sophisticated Storage Create Integration:** `0.1.25.260` → `0.1.26.279`
+- **Sophisticated Storage In Motion:** `0.10.40.413` → `0.10.41.431`
+- **SSRD:** `2.1.1-beta` → `2.1.2`
+- **Starcatcher:** `6.1` → `6.4`
+- **SuperMartijn642's Core Lib:** `1.1.29.1` → `1.1.30`
+- **Supplementaries:** `4.1.8` → `4.1.9`
+- **Talking Heads:** `1.2.0` → `1.2.2`
+- **Vista:** `7.1.4` → `7.1.7`
+- **WorldWeaver:** `21.0.37` → `21.0.38`
+
+*Alles an seinem Platz, alles verdrahtet. Wir sehen uns da draußen!*
+*Tim*
+
+## 1.7.5 (2026-12-25)
+
+*Ein Patch mit einem Dutzend neuer Mods, einem überarbeiteten Vista und einer langen Liste an Mod-Updates.*
+
+### Neu an Bord
+- Locked In Slots 21.1.0
+- Stonecutting Upgrade 21.1.0
+- Electroenergetics 1.1.5
+- Horns and Whistles 0.2.0
+- Talking Heads 1.2.0
+- Iris Veil 0.3.0
+- BBE 1.3.5
+- Deployer 1.4.0
+- Extra Gauges 2.5.0
+- Farwheel 1.1.0
+- Faster Shadow Mapper 1.0.2
+- Radiance 0.1.6 Alpha, ausgeschaltet geliefert
+- Catalyst 0.17.0, in den Pack-Dateien mitgeliefert
+
+### Unter der Haube
+- Greased Gears 0.15.0 bringt Optionen für den Biom-Cache, die Biom-Priorität im Atlas, die Streuung beim Entity-Culling, die Schrank-Attrappe der Möbel und die Lautsprecher-Geometrie. Die Cache-Option für Subtle Effects ist weg.
+- Euphoria Patcher 1.11.8: Beide Complementary-Shaderpacks wurden damit aktualisiert.
+- MemGuard und Catalyst werden in den Pack-Dateien statt als Downloads geliefert.
+- Sodium Options API ist jetzt aktiv. Vorher wurde es ausgeschaltet geliefert.
+- Fresh Animations hat sechs weitere Add-ons bekommen: Drodi's Villagers, Drodi's Slimes, Quivers, More Piglins, Vanilla Backport und 3D Harness. Das Basispaket ist auf 1.11.3, Refined Torches auf 2.2.2, AA4 Structure Markers auf 1.8.3 und Fluid & Foolish auf 1.0.2.
+- Electroenergetics und Create: Power Grid haben gleich benannte Teile, und Power Grid hat Vorrang. Die Rezepte und Rezeptbrowser-Einträge der doppelten Electroenergetics-Teile (Diode, Electric Pump, Energy Meter, Fuse Holder, Redstone Relay, Relay und Resistor) sind entfernt.
+
+### Abschied
+- All The Heads
+- DH Turbo
+- MonoLib
+
+### Config-Änderungen
+**Server**
+- Create Flight Control: Die Überschallknall-Wolke wurde überarbeitet, mit neuen Einstellungen für Größe, Luftfeuchtigkeit, Höhe, Lebensdauer und Triebwerks-Treibstoffarten. Die alten Mesh-Optionen sind weg.
+- Bandwidth Optimizer: neue Hauptschalter für die Mod, den Client und den Cross-Frame-Modus. Die alten Optionen für Logging und Batch-Kompression sind weg.
+- Distant Horizons: nutzt 16 Threads (vorher 8), und die LOD-Renderdistanz beträgt 128 Chunks (vorher 256).
+- Starcatcher: Die Create-Fische lassen sich auch ohne Create fangen (aus).
+- Create Railways Navigator: Wartende Züge suchen alle 40 Ticks nach einer Route, mit einem zufälligen Versatz von 2 Ticks.
+- Hexalia: Die Reichweite des Gateways beträgt 4096 Blöcke, und ein Waylock fängt Teleports innerhalb von 24 Blöcken ab.
+- Submarine Hull: Werte für die neuen Blöcke von Horns and Whistles und Let's Do Alpine Whispers. Die Einträge von All The Heads sind weg.
+
+**Client-Standards**
+- Die Standard-Ressourcenpakete enthalten jetzt auch die Continuity-Standards, die Korrektur für das Culling von Glasscheiben und die Unterstützung für Meadow Connected Textures.
+- Immersive Overlays: Das Thermometer muss nicht in deiner Hand sein, das Homeostatic-Thermometer funktioniert, und die Windfahne aus Supplementaries zählt für den Wind.
+- Sound Physics Remastered: Schallraten für Electroenergetics und Horns and Whistles.
+- Fancy World Animations: neue Optionen für Schwinggeschwindigkeit und -stärke (0.5).
+
+**Neue Optionen aus aktualisierten Mods**
+- Vista: neue Optionen, um Ton an Suchern aufzunehmen (Auto), eine gebrannte Kassette, die eine URL abspielt (aus), und eine Einstellung dafür, was Fernseher und Projektoren mit Strom versorgt.
+- Loconautics: Scheinwerferstrahlen mit schlichtem Licht als Ersatz, eine Option, die gekoppelte Züge geladen hält, eine Option für die Neigung der Wagen, die Belastung der Industrial Pump und eine Option für Portal-Zwillinge (aus).
+- Foundation: Landansprüche, standardmäßig aus. Ein Spieler kann 3 Gebiete von bis zu 256 Chunks beanspruchen.
+- Hands-On Delight: Die Backmatte von Ube's Delight funktioniert als Station. Hands-On Let's Do: Die Palmenbar von Beach Party funktioniert als Station.
+- Extra Gauges: Grenzen und Muster für die Schnurmesser.
+- Farwheel: Das Zusammenführen von Modellen steht auf Safe.
+- DragonLib: Grenzen für das Aufteilen und Zusammensetzen großer Nachrichten.
+- Durability Tooltip: eine leere Zeile über dem Tooltip und das Ersetzen der erweiterten Tooltip-Zeile (beides aus).
+- Fancy Tab Sections: merkt sich, welche Abschnitte ein- oder ausgeklappt sind.
+
+**Neue Configs**
+- Asphodel API, BBE, Catalyst, Create Avionics, Deployer, DragonLib, Electroenergetics, Extra Gauges, Farwheel, Horns and Whistles, Locked In Slots, Stonecutting Upgrade und Talking Heads.
+
+### Mod-Regal
+62 Mods wurden aktualisiert.
+
+- **Akilib:** `0.5.0` → `0.6.2`
+- **Almost Unified:** `1.4.2` → `1.5.0`
+- **Ambient Sounds:** `6.4.0` → `6.4.1`
+- **Asphodel API:** `1.4.5` → `1.5.0`
+- **Bandwidth Optimizer:** `5.10.35.170` → `5.11.36.180`
+- **Collective:** `9.3` → `9.8`
+- **Create Avionics:** `0.7.0` → `0.8.3`
+- **Create Deco:** `2.1.3` → `2.2.0`
+- **Create Factory Logistics:** `1.6.1` → `1.6.2`
+- **Create Furniture Seats:** `5.0` → `6.0`
+- **Create Railways Navigator:** `0.10.1` → `0.10.2`
+- **Curios:** `9.6.1` → `9.5.1`
+- **Diegesis:** `1.0.0-beta.28` → `1.0.0-beta.30`
+- **Distant Horizons:** `3.4.1` → `3.5.0`
+- **Distant Thunders:** `1.6.2` → `1.6.5`
+- **DragonLib:** `3.0.29` → `3.1.1`
+- **Durability Tooltip:** `1.2.0` → `1.3.0`
+- **Entity Model Features:** `3.3.16` → `3.3.17`
+- **Entity Texture Features:** `7.2.10` → `7.2.11`
+- **Euphoria Patcher:** `1.11.7` → `1.11.8`
+- **Fancy Tab Sections:** `6.2.1` → `7.0`
+- **Friends & Foes:** `5.0.8` → `5.0.9`
+- **Fusion:** `1.3.18` → `1.3.18.1`
+- **Greased Gears:** `0.14.1` → `0.15.0`
+- **Hands-On Delight:** `1.10.1` → `1.11.0`
+- **Hands-On Let's Do:** `1.3.4` → `1.4.0`
+- **Hexalia:** `1.3.8.3` → `1.3.9`
+- **Hybrid Aquatic Starcatcher Compat:** `0.6.6` → `0.6.8`
+- **Immersive Lanterns:** `2.0.1` → `2.0.3`
+- **Immersive Overlays:** `1.8.9` → `1.8.10`
+- **Kotlin for Forge:** `2.20.2` → `2.22.0`
+- **Lazyyyyy:** `0.16.3` → `0.16.4`
+- **LDLib2:** `2.2.51` → `2.2.52`
+- **Let's Do Alpine Whispers:** `1.0.5` → `1.0.6`
+- **Let's Do Foundation:** `1.1.1` → `1.1.3`
+- **Let's Do Meadow:** `1.4.12` → `1.4.13`
+- **Let's Do Vinery:** `1.5.6` → `1.5.7`
+- **Loconautics:** `0.1.4BETA` → `0.1.5BETA`
+- **Mezz Config:** `0.7.5` → `0.7.6`
+- **ModernFix:** `5.28.0` → `5.29.1`
+- **Modonomicon:** `1.123.4` → `1.124.1`
+- **Moonlight:** `3.9.6` → `3.9.7`
+- **Optimized Block Entities:** `1.2.16-patch.1` → `1.3.4`
+- **Particle Effects:** `2.0.0` → `2.0.1`
+- **Player Animation Lib:** `1.1.6` → `1.1.7`
+- **Preloading Tricks:** `4.0.0` → `4.0.1`
+- **Reflex:** `1.2.1` → `2.1.5`
+- **Sable:** `2.0.6` → `2.0.7`
+- **Selling Bin:** `2.0` → `2.2`
+- **Simple Voice Chat:** `2.6.22` → `2.6.28`
+- **Sodium Options API:** `2.0.0` → `2.2.0`
+- **Sophisticated Core:** `1.5.51.2541` → `1.5.52.2544`
+- **Sophisticated Storage:** `1.6.30.2280` → `1.6.31.2284`
+- **Starcatcher:** `5.4` → `6.1`
+- **Starter Kit:** `9.2` → `9.3`
+- **Structure Layout Optimizer:** `1.0.13` → `1.0.14`
+- **SuperMartijn642's Core Lib:** `1.1.29` → `1.1.29.1`
+- **Supplementaries:** `4.1.7` → `4.1.8`
+- **Veil:** `4.6.0` → `4.6.1`
+- **Villages and Pillages:** `2.0.0` → `2.0.1`
+- **Vista:** `6.1.0` → `7.1.4`
+- **WaveyCapes:** `1.11.3` → `1.11.4`
+
 ## 1.7.4 (2026-12-19)
 
 *Ein kleiner Patch mit einer Runde Mod-Updates und eingeschaltetem GPUTape.*

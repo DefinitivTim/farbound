@@ -34,7 +34,7 @@ Chapter: **Anchors Aweigh**, which also holds the fishing quests, see [[Home and
 - **Towing:** tether animals and mobs to your vehicles with physics ropes and take them along. A creature carries two ropes by default.
 - **Cars and trucks:** wheel mounts and tires up to monstrous sizes, sticky tires that grip slopes, caterpillar tracks and tunnel boring machines.
 - **Roller coasters:** real physics coasters with launches and loops.
-- **Horses:** breeds with their own strengths, gaits from walk to gallop, armor, carts, plows and seeders.
+- **Horses:** breeds with their own strengths, gaits from walk to gallop, armor, carts, plows and seeders. The Wrangler, a village horse trader, is introduced in the Overland quests.
 
 Chapter: **Overland**.
 

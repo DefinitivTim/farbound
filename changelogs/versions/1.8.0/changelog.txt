@@ -1,0 +1,99 @@
+Hello, Farbounders! Everything has its place now: the creative inventory is sorted into 41 tabs by purpose, 26 new quests lead you through computers, power lines and horses, and a handful of new mods join the pack. 41 mods got an update on top.
+
+SETTING SAIL
+
+- A sorted creative inventory. 41 new Farbound tabs group blocks and items by purpose, such as Create, Kitchen, Trains & Coasters and Redstone, Displays & Computers. Every tab is split into titled sections.
+- 26 new quests. Bleeding Edge, Megawatt, Overland and Supply Chain grew by 6, 5, 8 and 7 quests, among them Fly by Wire, Big Red Button, Howdy, Partner and Logic Board.
+- New mods. Papyrus, Create Radiologistics, Immersive Optimization, Async Particles, Sodium Leaf Culling and Display Works join the pack.
+- Horses and the Wrangler. Icy's Better Horses jumped to 2.5.0 with many new abilities for horse breeds, and the new quests introduce the Wrangler, a village horse trader.
+
+NEW ARRIVALS
+
+- Create Radiologistics 1.2.0
+- Immersive Optimization 0.3.1
+- Async Particles 21.1.4.14
+- Sodium Leaf Culling 2.0.2
+- Papyrus 1.0.0: a config library for other mods
+- Display Works 1.20.0, shipped inside the pack files
+
+UNDER THE HOOD
+
+- The creative tabs were rebuilt with Tab Tailor. The 41 Farbound tabs replace the tabs of many mods, and the vanilla tabs were adjusted as well. The tab names are English.
+- The REMI stack groups were updated: 31 groups are new and 17 are gone.
+- Copper and iron wire of Electroenergetics are replaced by the wire of Create: Power Grid. The Electroenergetics wires lose their recipes and wire tags, so recipes that used them take Power Grid wire. Both wires are hidden in the recipe viewer, which only changes the display.
+
+FAREWELLS
+
+- SuperMartijn642's Config Lib
+
+CONFIG CHANGES
+
+Server
+- Icy's Better Horses: many new breed abilities (all on), and options for wild herds, gelding and a horse death message. The hoof dust option is gone.
+- Amendments: mobs that pick up an item stay loaded for 600 seconds (on), and blaze fireballs can be punched away like ghast ones.
+- Create Dragons Plus: missing Deployer waxing recipes are generated (on), Bulk Washing can age blocks by one oxidation stage (off), and Mechanical Mixers color items with dye fluids (on).
+- Oh The Biomes We've Gone: toggles for the Asphodel Meadow, Palisade Grove and Tuscany Plains, and for the flowers on plains.
+- Better Nether: frequency settings for its biomes.
+
+Client defaults
+- Sodium Leaf Culling is on Solid Aggressive.
+- Talking Heads: new animation settings for the jaw split, nod, bounce and squish.
+- Foundation: menus and the recipe book of Let's Do mods use detailed textures (on).
+- Sound Physics Remastered: sound rates for the birds of Oh The Biomes We've Gone.
+
+New options from updated mods
+- Immersive Optimization: entities are optimized (on), block entities are not (off), and culling by distance, tracking and viewport is on.
+- Papyrus: config files reload while the game runs (on), and server configs can be edited from a client.
+- Farm & Charm: Mozzarella restores 3 hunger points, and a tooltip shows info for food on the stove (on).
+
+New configs
+- Immersive Optimization, Papyrus and Sodium Leaf Culling.
+
+MOD SHELF
+
+41 mods were updated.
+
+- Almost Unified: 1.5.0 → 1.5.1
+- Amendments: 2.3.7 → 2.3.8
+- Asphodel API: 1.5.0 → 1.5.1
+- Bandwidth Optimizer: 5.11.36.180 → 5.11.36.185
+- BCLib: 21.0.35 → 21.0.37
+- Better End: 21.0.44 → 21.0.47
+- Better Nether: 21.0.35 → 21.0.36
+- CC: Tweaked: 1.122.0 → 1.123.0
+- Create Coaster Seats: 1.2 → 1.3
+- Create Dragons Plus: 1.11.9 → 1.11.10
+- Diegesis: 1.0.0-beta.30 → 1.0.0-beta.35
+- DnD Aero Compat: 1.0.0 → 1.1.1
+- DragonLib: 3.1.1 → 3.1.2
+- Fusion: 1.3.18.1 → 1.3.20
+- Hands-On Delight: 1.11.0 → 1.11.1
+- Hybrid Aquatic Starcatcher Compat: 0.6.8 → 0.6.9
+- Icy's Better Horses: 2.1.8 → 2.5.0
+- ImmediatelyFast: 1.6.15 → 1.6.16
+- Kotlin for Forge: 5.13.0 → 5.14.0
+- Lazyyyyy: 0.16.4 → 0.16.5
+- LDLib2: 2.2.52 → 2.2.53
+- Let's Do Alpine Whispers: 1.0.6 → 1.0.7
+- Let's Do Farm & Charm: 1.1.31 → 1.1.32
+- Let's Do Foundation: 1.1.3 → 1.1.5
+- ModernFix: 5.29.1 → 5.29.2
+- Moonlight: 3.9.7 → 3.9.9
+- Oh The Biomes We've Gone: 2.6.4 → 2.7.0
+- Reflex: 2.1.5 → 2.1.6
+- Sodium Options API: 2.2.0 → 2.2.1
+- Sophisticated Backpacks: 3.26.27.2292 → 3.26.28.2310
+- Sophisticated Core: 1.5.52.2544 → 1.5.55.2561
+- Sophisticated Storage: 1.6.31.2284 → 1.6.32.2295
+- Sophisticated Storage Create Integration: 0.1.25.260 → 0.1.26.279
+- Sophisticated Storage In Motion: 0.10.40.413 → 0.10.41.431
+- SSRD: 2.1.1-beta → 2.1.2
+- Starcatcher: 6.1 → 6.4
+- SuperMartijn642's Core Lib: 1.1.29.1 → 1.1.30
+- Supplementaries: 4.1.8 → 4.1.9
+- Talking Heads: 1.2.0 → 1.2.2
+- Vista: 7.1.4 → 7.1.7
+- WorldWeaver: 21.0.37 → 21.0.38
+
+Everything in its place, everything wired up. See you out there!
+Tim

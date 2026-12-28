@@ -16,9 +16,8 @@ Farbound ships with a full optimization stack (Sodium, Lithium, ModernFix, C2ME 
 
 ## Distant Horizons
 
-Distant Horizons draws far-away terrain at reduced detail, so you can see much further than your render distance. It is included but **off by default**. Switch it on in its settings when you want the view. The pack default is a radius of 256 chunks at medium quality.
+Distant Horizons draws far-away terrain at reduced detail, so you can see much further than your render distance. It is included but **off by default**. Switch it on in its settings when you want the view. The pack default is a radius of 128 chunks at medium quality.
 
-- **DH Turbo** generates distant terrain straight from the world noise.
 - **SSRD** is an add-on that handles physics contraptions for Distant Horizons.
 - Give the instance **12 GB** of RAM when you enable it. If frames drop, turn it off first or lower the radius.
 
